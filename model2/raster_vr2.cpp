@@ -27,6 +27,7 @@
 #include <numeric>
 #include "compat/bit_cast.h"
 #include "vr2_scene.h"
+#include "vr2_states.h"
 namespace rt {
 
 namespace {
@@ -629,7 +630,7 @@ void Raster::draw_scanline_tex(int32_t y, int32_t x0, int32_t x1, const float *s
 }
 
 // how the SPEC VR2 core would colour a polygon (vr2_way 1: grey palette of the light level x colour + base; 0 the board's own)
-int vr2_way = 0;
+int vr2_way = 0; std::vector<float> vr2_near; size_t vr2_glass_at = 0; u32 vr2_states = 0; static u32 vr2_last[4];
 static void vr2_shades(const VideoMem &m, const u8 *gam, u32 color, u32 lumabase, u32 light, u32 *out) {
     const u32 at[3] = {(color & 31) << 8, 0x2000 + ((color >> 5 & 31) << 8), 0x4000 + ((color >> 10 & 31) << 8)}, gr[3] = {31 << 8, 0x2000 + (31 << 8), 0x4000 + (31 << 8)};
     const double top[3] = {31, 63, 31}; double c[3][16];
@@ -894,7 +895,7 @@ void vr2_scene(Vr2Scene &S, std::span<const GeoPoly> polys, int windows, const V
     // is drawn over all earlier opaque ones anyway and has to beat only see-through ones (DS). So only the cells that a see-through one touches matter: those first (each row a word of 62 bits),
     // and an opaque one that touches none of them is done at once
     constexpr int CW = 62, CH = 48; struct Hit { u32 cell; float w, s; };      /* s: how much 1/z changes inside the cell (at most a twentieth): without it a shadow came through the tyre beside it in thin slivers, others in each picture */
-    static std::vector<float> near; near.assign(polys.size(), 1.0f); static float D[CW * CH], DS[CW * CH]; std::memset(D, 0, sizeof D); std::memset(DS, 0, sizeof DS); uint64_t mask[CH] = {}; bool any = false;
+    std::vector<float> &near = vr2_near; near.assign(polys.size(), 1.0f); static float D[CW * CH], DS[CW * CH]; std::memset(D, 0, sizeof D); std::memset(DS, 0, sizeof DS); uint64_t mask[CH] = {}; bool any = false;
     static std::vector<Hit> hits; size_t nh = 0;      /* (plain room, grown before a polygon: at most 8 corners and 6 triangles of all cells) */
      static std::vector<std::array<u32, 2>> span; span.assign(polys.size(), {0, 0}); float most = 1; u32 moved = 0;
     auto cells = [&](const GeoPoly &p, bool all) {
@@ -936,8 +937,9 @@ void vr2_scene(Vr2Scene &S, std::span<const GeoPoly> polys, int windows, const V
     static const bool say_near = std::getenv("NEAR"); if (say_near) std::fprintf(stderr, "depth: %u of %zu moved, by %g at most\n", moved, polys.size(), most);
     static const u32 mipd = std::getenv("MIPD") ? u32(std::atoi(std::getenv("MIPD"))) & 15 : 1u;       // the core's size choice: quarters of its own (4 = as the core would)
     // the lists. Room for all of them at once, then plain words one after the other
-    size_t words = 8 * (3 + 3 * 5) + S.glass.size(); for (auto &q : order) words += 8 * (1 + size_t(polys[q.i].num_vertices)); words += 40 * (S.over.size() + S.flat.back.size() + S.flat.front.size() * (S.moves.empty() ? 1 : 49)); const size_t start = S.ta.size(); S.ta.resize(start + words); u32 *o = S.ta.data() + start;
-    auto head = [&](u32 list, u32 isp, u32 tsp, u32 tcw, bool tex, bool off) { o[0] = 4u << 29 | list << 24 | 1u << 23 | (tex ? 8u : 0) | (off ? 4u : 0), o[1] = isp | (tex ? 1u << 25 : 0) | (off ? 1u << 24 : 0), o[2] = tsp, o[3] = tcw, o[4] = o[5] = o[6] = o[7] = 0; o += 8; };
+    fewer_states(polys, of[0], vr2_states); vr2_states = 0; size_t words = 8 * (3 + 3 * 5) + S.glass.size(); for (auto &q : order) words += 8 * (1 + size_t(polys[q.i].num_vertices)); words += 40 * (S.over.size() + S.flat.back.size() + S.flat.front.size() * (S.moves.empty() ? 1 : 49)); const size_t start = S.ta.size(); S.ta.resize(start + words); u32 *o = S.ta.data() + start;
+    auto head = [&](u32 list, u32 isp, u32 tsp, u32 tcw, bool tex, bool off) { o[0] = 4u << 29 | list << 24 | 1u << 23 | (tex ? 8u : 0) | (off ? 4u : 0), o[1] = isp | (tex ? 1u << 25 : 0) | (off ? 1u << 24 : 0), o[2] = tsp, o[3] = tcw, o[4] = o[5] = o[6] = o[7] = 0;
+        vr2_states += u32(((o[0] ^ vr2_last[0]) | (o[1] ^ vr2_last[1]) | (o[2] ^ vr2_last[2]) | (o[3] ^ vr2_last[3])) != 0); std::memcpy(vr2_last, o, 16); o += 8; };      /* (counted on the way, for vr2_states.h) */
     auto vert = [&](bool end, float x, float y, float z, float u, float v, u32 c, u32 a) { o[0] = 7u << 29 | (end ? 1u << 28 : 0), o[1] = fbits(x), o[2] = fbits(y), o[3] = fbits(z), o[4] = fbits(u), o[5] = fbits(v), o[6] = c, o[7] = a; o += 8; S.verts++; };
     auto flat = [&](u32 list, const Vr2Quad &q, float z, float dx = 0) { const bool holes = q.tex > 3; head(list, 7u << 29, 1u << 29 | 2u << 22 | 1u << 13 | (list ? 1u << 20 | 0u << 19 : 0) | 3u << 6 | 6u << 3 | 6u, (holes ? 0u : 1u) << 27 | S.flat_at[q.tex] / 8, true, false);
         const bool on = z < 1 && vr2_sky && vr2_margin; const float l = on && q.x0 <= 0 ? M : 0, r = on && q.x1 >= 639.9f ? M : 0, x0 = 320 + (q.x0 - 320) * (496 / N) + (dx - l) * X, x1 = 320 + (q.x1 - 320) * (496 / N) + (dx + r) * X, u = q.u - l / 512;
@@ -975,7 +977,7 @@ void vr2_scene(Vr2Scene &S, std::span<const GeoPoly> polys, int windows, const V
                 std::sort(xs, xs + nx), std::sort(ys, ys + ny); for (int i = 0; i + 1 < nx; i++) for (int k = 0; k + 1 < ny; k++) { if (xs[i + 1] <= xs[i] || ys[k + 1] <= ys[k]) continue; const float mx = (xs[i] + xs[i + 1]) / 2 * (496 / 640.0f), my = (ys[k] + ys[k + 1]) / 2 * 0.8f; float dx = 0; for (const Vr2Move &b : S.moves) if (mx > b.x0 && mx < b.x1 && my > b.y0 && my < b.y1) dx = b.dx;
                     const Vr2Quad p{q.tex, xs[i], ys[k], xs[i + 1], ys[k + 1], q.u + (xs[i] - q.x0) * (496 / 640.0f / 512), q.v + (ys[k] - q.y0) * (0.8f / 512)}; flat(4, p, z, dx); } z *= 1.0005f; } }
         if (l == 2) { float z = 2e7f; for (const Vr2Box &b : S.over) { head(4, 6u << 29, 1u << 29 | 2u << 22 | 1u << 20, 0, false, false); vert(false, b.x0, b.y0, z, 0, 0, b.c, 0), vert(false, b.x1, b.y0, z, 0, 0, b.c, 0), vert(false, b.x0, b.y1, z, 0, 0, b.c, 0), vert(true, b.x1, b.y1, z, 0, 0, b.c, 0); z = 3e7f; } }
-        if (l == 1 && !S.glass.empty()) std::memcpy(o, S.glass.data(), S.glass.size() * 4), o += S.glass.size();
+        if (l == 1 && !S.glass.empty()) vr2_glass_at = size_t(o - S.ta.data()), std::memcpy(o, S.glass.data(), S.glass.size() * 4), o += S.glass.size();
         std::memset(o, 0, 32); o += 8;
     }
     S.ta.resize(size_t(o - S.ta.data()));

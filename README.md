@@ -31,7 +31,7 @@ It makes both programs, the zip for the SD card and the package for Pinedra Coll
 ## What is where
 
 - `dcday/`: Daytona's own part: settings, build, tests (`check.sh` against the interpreter, `pace.py` for late pictures, `pgo.sh` for the recorded profile)
-- `arcday/`: the arcade version's own part; `arcday/engine/`: the Model 2 board, from alphanu1's project (below); `arcday/racing_lines.h`: the racing line, places recorded while a race ran (`arcday/line.cpp`), nothing from the game's files
+- `arcday/`: the arcade version's own part; `arcday/engine/`: the Model 2 board, from alphanu1's project (below); `arcday/racing_lines.h`: the racing line, places recorded while a race ran (`arcday/line.cpp`), on the height of the road there (`arcday/line_fit.cpp`), nothing from the game's files
 - `model2/`: what is ours for the Model 2 board: the three translators, the graphics for SPEC VR2, save states, menu. It knows no game; `model2/NOTES.md` says what was learned
 - `game/`: the runtime and the translator, shared with [the Virtual-On port](https://github.com/230-v/virtual-on-pinedra); Daytona's routines are `game/translator/rt/day_kernel.c`, its test driver `game/port/runtime/day_ai.c`
 - `NOTES.md`: the findings of both ports; Daytona's are at the end, with a first look at online play for the arcade version

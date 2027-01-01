@@ -72,7 +72,7 @@ Daytona USA for Sega's Model 2 board (1994, Revision A), with its three courses.
 
 | Line | What it does |
 |---|---|
-| Video | *FPS Counter*; *Gamma*: as in MAME, off, or in between; *Draw Distance*: how far the scenery is drawn; *Widescreen (trial)*: a wider view, unfinished; *Speed*: the original's 57.5 pictures a second, or 60Hz: smoother on a 60 Hz screen, the game runs 4% faster, music and sounds keep their speed; *Racing Line*: a band on the road, green: full speed, yellow: lift, red: brake. It costs a little speed in the busiest places |
+| Video | *FPS Counter*; *Gamma*: as in MAME, off, or in between; *Draw Distance*: how far the scenery is drawn; *Widescreen (trial)*: a wider view, unfinished; *Speed*: the original's 57.5 pictures a second, or 60Hz: smoother on a 60 Hz screen, the game runs 4% faster, music and sounds keep their speed; *Racing Line*: a band on the road, green where nothing has to be done, and by yellow and orange to red, the harder you have to brake for the bend ahead. It costs a little speed in the busiest places |
 | Cheats | *Infinite Time* |
 | Savestate Slot, Save state, Restore state | as in the Dreamcast version. Restoring takes about 10 seconds |
 | Region | USA (miles, the default), Japan (kilometres), Export. A change starts the game again |
