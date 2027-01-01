@@ -35,3 +35,4 @@ dcday/tr/*.bin
 *.zip
 *.tar.gz
 *.gdi
+arcday/build/

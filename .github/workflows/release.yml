@@ -17,7 +17,7 @@ jobs:
           tag=$(ls releases/*.md | sort -V | tail -n 1 | xargs basename -s .md)
           echo "tag=$tag" >> "$GITHUB_ENV"
           ./make.sh "${tag#v}"
-          sha256sum dcday/build/native/dcday.mister
+          sha256sum dcday/build/native/dcday.mister arcday/build/daytonaarc.mister
           sha256sum -c "releases/$tag.sha256"
       - name: publish
         env:

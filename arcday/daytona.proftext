@@ -1,0 +1,13503 @@
+# IR level Instrumentation Flag
+:ir
+SDL_OpenAudioDeviceStream
+# Func Hash:
+948827212711103829
+# Num Counters:
+9
+# Counter Values:
+0
+0
+0
+3
+3
+3
+0
+3
+0
+
+SDL_PutAudioStreamData
+# Func Hash:
+380799705160696405
+# Num Counters:
+20
+# Counter Values:
+6615862
+0
+6148037
+7922
+0
+3
+7922
+0
+0
+7922
+527
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+SDL_ResumeAudioStreamDevice
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+_ZN2rt11vr2_paletteEPj
+# Func Hash:
+290495010161661488
+# Num Counters:
+5
+# Counter Values:
+13312
+8320
+832
+13
+520
+
+_ZN2rt12open_archiveERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+532874149116672666
+# Num Counters:
+25
+# Counter Values:
+111
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+
+_ZN2rt14import_rom_setERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+499885946020155077
+# Num Counters:
+53
+# Counter Values:
+58982400
+393216
+21
+72
+0
+90
+90
+24
+18
+6
+6
+12
+6
+6
+6
+3
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+2
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+3
+1
+arcday/engine/src/runtime/archive.cpp;_ZN2rt12_GLOBAL__N_110ZipArchive4readERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE:90
+1
+arcday/engine/src/runtime/archive.cpp;_ZN2rt12_GLOBAL__N_110ZipArchiveD0Ev:3
+0
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+5
+0
+0
+0
+1
+513:6
+1
+513:6
+
+_ZN2rt3Cpu14take_interruptEii
+# Func Hash:
+1032309126241189887
+# Num Counters:
+2
+# Counter Values:
+12459
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+6
+1
+_ZN2rt7M2Board10read_dwordEj:12459
+1
+_ZN2rt7M2Board10read_dwordEj:12459
+1
+_ZN2rt7M2Board10read_dwordEj:12459
+1
+_ZN2rt7M2Board11write_dwordEjj:12459
+1
+_ZN2rt7M2Board11write_dwordEjj:12459
+1
+_ZN2rt7M2Board11write_dwordEjj:12459
+
+_ZN2rt3Cpu17execute_set_inputEii
+# Func Hash:
+727480581444715430
+# Num Counters:
+10
+# Counter Values:
+24922
+24918
+24918
+3409
+9088
+0
+0
+15830
+9050
+9050
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+5
+1
+_ZN2rt7M2Board10read_dwordEj:24918
+1
+_ZN2rt7M2Board10read_dwordEj:3409
+1
+_ZN2rt7M2Board11write_dwordEjj:3409
+1
+_ZN2rt7M2Board10read_dwordEj:3409
+1
+_ZN2rt7M2Board11write_dwordEjj:3409
+
+_ZN2rt3Cpu18check_pending_irqsEv
+# Func Hash:
+1108953161586758707
+# Num Counters:
+9
+# Counter Values:
+391934
+3409
+3
+12461
+3409
+3409
+3409
+0
+3409
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+7
+1
+_ZN2rt7M2Board10read_dwordEj:12461
+1
+_ZN2rt7M2Board10read_dwordEj:12461
+1
+_ZN2rt7M2Board10read_dwordEj:3409
+1
+_ZN2rt7M2Board11write_dwordEjj:3409
+0
+1
+_ZN2rt7M2Board11write_dwordEjj:3409
+1
+_ZN2rt8Lockstep7on_takeEPvijb:3409
+
+_ZN2rt3Cpu20check_immediate_irqsEv
+# Func Hash:
+1108181533999232682
+# Num Counters:
+4
+# Counter Values:
+9050
+9050
+9050
+9050
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN2rt8Lockstep7on_takeEPvijb:9050
+
+_ZN2rt3Cpu24i960_read_word_unalignedEj
+# Func Hash:
+542754882849004180
+# Num Counters:
+2
+# Counter Values:
+0
+11067
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+3
+0
+0
+1
+_ZN2rt7M2Board9read_wordEj:11067
+
+_ZN2rt3Cpu25i960_read_dword_unalignedEj
+# Func Hash:
+903980577543346836
+# Num Counters:
+2
+# Counter Values:
+0
+7947229
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+5
+0
+0
+0
+0
+1
+_ZN2rt7M2Board10read_dwordEj:7947229
+
+_ZN2rt3Cpu25i960_write_word_unalignedEjt
+# Func Hash:
+542754882849004180
+# Num Counters:
+2
+# Counter Values:
+0
+3353471
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+3
+0
+0
+1
+_ZN2rt7M2Board10write_wordEjt:3353471
+
+_ZN2rt3Cpu26i960_write_dword_unalignedEjj
+# Func Hash:
+903980577543346836
+# Num Counters:
+2
+# Counter Values:
+0
+31336808
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+5
+0
+0
+0
+0
+1
+_ZN2rt7M2Board11write_dwordEjj:31336808
+
+_ZN2rt3Cpu5resetEv
+# Func Hash:
+927006190477508607
+# Num Counters:
+1
+# Counter Values:
+3
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+4
+1
+_ZN2rt7M2Board10read_dwordEj:3
+1
+_ZN2rt7M2Board10read_dwordEj:3
+1
+_ZN2rt7M2Board10read_dwordEj:3
+1
+_ZN2rt7M2Board10read_dwordEj:3
+
+_ZN2rt3Cpu6do_retEv
+# Func Hash:
+1063614630134571813
+# Num Counters:
+3
+# Counter Values:
+12459
+514407
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+1
+_ZN2rt7M2Board10read_dwordEj:12459
+1
+_ZN2rt7M2Board10read_dwordEj:12459
+
+_ZN2rt3Cpu7do_callEjij
+# Func Hash:
+592238260523515697
+# Num Counters:
+6
+# Counter Values:
+0
+515659
+11207
+12459
+515659
+515659
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+_ZN2rt3Cpu8do_ret_0Ev
+# Func Hash:
+971686718496720099
+# Num Counters:
+6
+# Counter Values:
+0
+11207
+0
+515659
+0
+515659
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+_ZN2rt3Cpu8send_iacEj
+# Func Hash:
+784642823274115620
+# Num Counters:
+9
+# Counter Values:
+0
+0
+0
+0
+0
+1
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+6
+1
+_ZN2rt7M2Board10read_dwordEj:1
+1
+_ZN2rt7M2Board10read_dwordEj:1
+1
+_ZN2rt7M2Board10read_dwordEj:1
+1
+_ZN2rt7M2Board10read_dwordEj:1
+0
+0
+
+_ZN2rt3CpuC2EPNS_3BusE
+# Func Hash:
+287486625225000509
+# Num Counters:
+6
+# Counter Values:
+93
+9
+9
+9
+9
+3
+
+_ZN2rt3Geo12geo_log_dataEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+20480
+10
+
+_ZN2rt3Geo14geo_parse_np_sEPNS0_9geo_stateENS_6GeoPtrEj
+# Func Hash:
+633652893411823515
+# Num Counters:
+23
+# Counter Values:
+26169520
+26534959
+26534959
+0
+14298585
+26169520
+26534959
+365439
+23207865
+2961655
+0
+0
+365439
+8440204
+7695623
+4236882
+6742167
+10701410
+6742167
+6742167
+6742167
+0
+2415840
+
+_ZN2rt3Geo14geo_zsort_modeEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+7758
+
+_ZN2rt3Geo14model2_3d_pushEPNS0_12raster_stateEj
+# Func Hash:
+498665081336329745
+# Num Counters:
+31
+# Counter Values:
+34672
+3657036
+762160
+0
+0
+365440
+1461912
+52008
+2135358
+7758
+2128471
+8668
+1
+6887
+48
+99
+2039664
+81920
+11
+8
+0
+0
+0
+8668
+8668
+8668
+34672
+34672
+0
+0
+0
+
+_ZN2rt3Geo15geo_direct_dataEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+1124680650144255556
+# Num Counters:
+3
+# Counter Values:
+19
+11
+1
+
+_ZN2rt3Geo15geo_object_dataEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+1031809832410711158
+# Num Counters:
+8
+# Counter Values:
+347230
+18209
+0
+0
+365439
+0
+0
+0
+
+_ZN2rt3Geo15geo_window_dataEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+52008
+8668
+
+_ZN2rt3Geo16geo_light_sourceEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+33528
+
+_ZN2rt3Geo16geo_matrix_writeEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+567185241071621559
+# Num Counters:
+4
+# Counter Values:
+2859756
+2859756
+238313
+238313
+
+_ZN2rt3Geo16geo_polygon_dataEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+942389666994816328
+# Num Counters:
+3
+# Counter Values:
+65536
+32
+32
+
+_ZN2rt3Geo16geo_texture_dataEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+2039664
+6877
+
+_ZN2rt3Geo18render_frame_startEv
+# Func Hash:
+1031809833866183761
+# Num Counters:
+8
+# Counter Values:
+7922
+7487
+0
+7734
+3
+3
+0
+7734
+
+_ZN2rt3Geo19geo_process_commandEPNS0_9geo_stateEjNS_6GeoPtrEPb
+# Func Hash:
+338375135572997726
+# Num Counters:
+33
+# Counter Values:
+47
+365439
+1
+8668
+2
+18
+7758
+33528
+12
+0
+7921
+0
+0
+0
+0
+0
+10
+6877
+0
+0
+6
+32
+33515
+238313
+928
+1
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt3Geo19geo_translate_writeEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+567185241071621559
+# Num Counters:
+4
+# Counter Values:
+36
+144
+12
+12
+
+_ZN2rt3Geo20model2_3d_push_pointEPNS0_12raster_stateERKNS_9GeoVertexE
+# Func Hash:
+650973720037799265
+# Num Counters:
+10
+# Counter Values:
+0
+365439
+0
+0
+730878
+730878
+0
+0
+0
+0
+
+_ZN2rt3Geo22geo_texture_parametersEPNS0_9geo_stateEjNS_6GeoPtrE
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+64
+2
+
+_ZN2rt3Geo25model2_3d_process_polygonILj3EEEvPNS0_12raster_stateEj
+# Func Hash:
+312111765525981206
+# Num Counters:
+43
+# Counter Values:
+0
+1418779
+15474572
+0
+0
+4539132
+4539132
+5436359
+1783704
+3736800
+4256337
+3798513
+312525
+312525
+2961663
+2961663
+2738779
+222884
+297284
+1513044
+1804555
+0
+0
+8
+2024913
+1257275
+1261
+45862
+1131121
+76980
+1131121
+0
+0
+0
+0
+1505257
+917253
+1397971
+1052515
+2961663
+5682451
+120
+0
+
+_ZN2rt3Geo25model2_3d_process_polygonILj4EEEvPNS0_12raster_stateEj
+# Func Hash:
+565350387329361942
+# Num Counters:
+45
+# Counter Values:
+4197265
+4211748
+149790943
+0
+0
+43591332
+43591332
+39505073
+94932912
+9521928
+12635244
+36871609
+2165036
+2165036
+23005335
+23005335
+20784805
+2423071
+15822152
+10897833
+12494049
+0
+0
+11
+10329816
+9211796
+15509
+373133
+7739236
+922169
+7739236
+0
+0
+0
+0
+10558643
+8667871
+5616024
+11358923
+9226496
+5533122
+23207866
+41119502
+653
+1130
+
+_ZN2rt3Geo5parseEj
+# Func Hash:
+631255614447711689
+# Num Counters:
+6
+# Counter Values:
+703076
+703076
+0
+0
+7922
+703077
+
+_ZN2rt3GeoC2ERKSt6vectorIhSaIhEES5_Pj
+# Func Hash:
+837436443864861884
+# Num Counters:
+22
+# Counter Values:
+93
+196605
+98301
+45
+33
+93
+93
+98301
+98301
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+1
+513:3
+1
+513:3
+
+_ZN2rt3Tgp4io_rEt
+# Func Hash:
+743478107530027199
+# Num Counters:
+24
+# Counter Values:
+1244359
+1220131
+5653
+0
+0
+0
+1289792
+742872
+6880375
+7015551
+480080
+2470143
+197773
+1485744
+399310
+2579584
+1239006
+418638
+2
+259465
+248586
+286446
+239842
+742872
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN2rt8TgpBoard5mem_rEj:6880375
+
+_ZN2rt3Tgp4io_wEtj
+# Func Hash:
+995382921305446237
+# Num Counters:
+14
+# Counter Values:
+1416084
+0
+0
+480080
+480080
+0
+1289792
+742872
+291070
+4888988
+1440240
+1416084
+742872
+1289792
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN2rt8TgpBoard5mem_wEjj:291070
+
+_ZN2rt3Tgp5resetEv
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+4
+1
+
+_ZN2rt3ZipC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+371266281908310785
+# Num Counters:
+56
+# Counter Values:
+111
+0
+3
+1404
+0
+111
+69
+0
+111
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt4Menu4drawERNS_8Vr2SceneE
+# Func Hash:
+5832818891131963
+# Num Counters:
+11
+# Counter Values:
+7922
+7922
+180
+7919
+180
+0
+180
+3
+3
+0
+0
+
+_ZN2rt4Menu4lineEPKcRiS3_
+# Func Hash:
+928018418602315060
+# Num Counters:
+7
+# Counter Values:
+816389
+711789
+104600
+104600
+104600
+104600
+0
+
+_ZN2rt4Menu4lookEv
+# Func Hash:
+350571158695315244
+# Num Counters:
+63
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+7922
+0
+3
+7922
+7922
+7922
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+4
+0
+0
+0
+0
+
+_ZN2rt5Video11build_layerEi
+# Func Hash:
+720498107169594852
+# Num Counters:
+9
+# Counter Values:
+14980160
+1872520
+129794048
+234065
+129584815
+31688
+129744896
+7490080
+6563899
+
+_ZN2rt5Video13decode_layersEv
+# Func Hash:
+832118858644836794
+# Num Counters:
+12
+# Counter Values:
+23032
+22450
+31688
+47104
+2879
+7919
+23
+7896
+3
+7896
+23
+7896
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+1
+513:23
+1
+513:7896
+1
+513:3
+
+_ZN2rt5Video13screen_updateERKSt6vectorINS_7GeoPolyESaIS2_EEiRKNS_8VideoMemE
+# Func Hash:
+381792262296175500
+# Num Counters:
+87
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+12288
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+6058
+7922
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+2
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+20
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+0
+0
+
+_ZN2rt5Video9palette_wEjPKhS2_
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+22538
+9947
+
+_ZN2rt5VideoC2EPKhS2_
+# Func Hash:
+357306009127007628
+# Num Counters:
+62
+# Counter Values:
+9
+9
+571389
+577341
+571389
+571389
+36861
+12285
+24576
+768
+12
+0
+0
+3
+0
+3
+0
+3
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+192
+
+_ZN2rt5crc32EPKhjj
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+143917056
+90
+
+_ZN2rt5state10keeping_onEb
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+54
+
+_ZN2rt5state3putERNS_8GameLoopERKSt6vectorIhSaIhEEPvjRNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+1138669268129757254
+# Num Counters:
+5
+# Counter Values:
+2
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+_ZN2rt5state5Parts3rawEPKcPvj
+# Func Hash:
+112208510888355238
+# Num Counters:
+22
+# Counter Values:
+194024
+117488
+10112
+10112
+10112
+0
+5056
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+59908
+59908
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+0
+0
+15
+1:2186
+4:2142
+2:370
+9:226
+513:48
+8:38
+16:12
+32:8
+128:8
+17:6
+256:4
+6:2
+33:2
+257:2
+512:2
+
+_ZN2rt5state5Parts4listINS0_3DueEEEvPKcRSt6vectorIT_SaIS7_EE
+# Func Hash:
+168794684018515630
+# Num Counters:
+26
+# Counter Values:
+48
+48
+4
+4
+4
+0
+2
+0
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+28
+28
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+0
+0
+1
+16:2
+
+_ZN2rt5state5Parts4listINS_7GeoPolyEEEvPKcRSt6vectorIT_SaIS7_EE
+# Func Hash:
+168794684018515630
+# Num Counters:
+26
+# Counter Values:
+36
+48
+4
+4
+4
+0
+2
+0
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+32
+32
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+0
+0
+1
+513:2
+
+_ZN2rt5state5Parts4listIhEEvPKcRSt6vectorIT_SaIS6_EE
+# Func Hash:
+1002772547974865649
+# Num Counters:
+14
+# Counter Values:
+108
+92
+8
+8
+0
+2
+2
+2
+0
+0
+60
+60
+0
+8
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:2
+
+_ZN2rt5state5Parts4listIjEEvPKcRSt6vectorIT_SaIS6_EE
+# Func Hash:
+168794684018515630
+# Num Counters:
+26
+# Counter Values:
+96
+132
+12
+12
+12
+0
+2
+4
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+60
+60
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+0
+0
+1
+513:2
+
+_ZN2rt5state5Parts4readEPKhj
+# Func Hash:
+93478048351853058
+# Num Counters:
+6
+# Counter Values:
+10144
+4
+0
+0
+0
+0
+
+_ZN2rt5state6InsideC2Ev
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+15849
+
+_ZN2rt5state6InsideD2Ev
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+15849
+
+_ZN2rt6Flat2d4lookINS_5VideoEEEvRKT_RNS_7Vr2FlatE
+# Func Hash:
+1080275687026930543
+# Num Counters:
+7
+# Counter Values:
+47532
+15844
+15844
+7922
+7916
+7650
+7922
+
+_ZN2rt6Flat2d4walkINS_5VideoEZNS0_4lookIS2_EEvRKT_RNS_7Vr2FlatEEUliiiiiiiE0_EEvS6_iT0_
+# Func Hash:
+929416419320157084
+# Num Counters:
+52
+# Counter Values:
+0
+29108
+20885756
+20885756
+3102
+831613
+845246
+54532
+54532
+10442878
+10442878
+10442878
+13633
+1188066
+13633
+1522808
+6205
+6
+27266
+6811
+32430
+3976
+32286
+6772
+1457
+29270
+32426
+47532
+0
+0
+3646
+5258
+20266
+0
+0
+2
+18
+27266
+10133
+4715
+32286
+32286
+0
+0
+17838
+29270
+0
+32426
+8
+25044
+13633
+194
+
+_ZN2rt6Flat2d4walkINS_5VideoEZNS0_4lookIS2_EEvRKT_RNS_7Vr2FlatEEUliiiiiiiE_EEvS6_iT0_
+# Func Hash:
+1105005772798212150
+# Num Counters:
+37
+# Counter Values:
+0
+0
+1702052
+1702052
+0
+67771
+68882
+4444
+4444
+851026
+851026
+851026
+1111
+0
+1111
+0
+2222
+6811
+0
+0
+0
+6772
+1457
+0
+0
+15844
+13622
+2222
+6811
+1393
+0
+0
+0
+0
+0
+0
+1111
+
+_ZN2rt6Flat2d5texelEijh
+# Func Hash:
+109769661357415060
+# Num Counters:
+4
+# Counter Values:
+7480384
+8827200
+7851904
+3902551
+
+_ZN2rt6Flat2d5tilesINS_5VideoEEEvRKT_
+# Func Hash:
+556960140800151756
+# Num Counters:
+12
+# Counter Values:
+14980160
+1872520
+468130
+99254272
+234065
+99205120
+24232
+7922
+6058
+7919
+9159680
+6563899
+
+_ZN2rt6GeoPtr4readEPjj
+# Func Hash:
+694937219948245338
+# Num Counters:
+5
+# Counter Values:
+229929666
+76643222
+76643222
+0
+0
+
+_ZN2rt6RasterC2Ev
+# Func Hash:
+484499721338387713
+# Num Counters:
+6
+# Counter Values:
+786429
+768
+3
+0
+0
+192
+
+_ZN2rt6Vr2Out4flatINS_5VideoEEEvRKT_RNS_7Vr2FlatEPj
+# Func Hash:
+141929911801866784
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+0
+0
+95064
+17198
+0
+9
+7922
+
+_ZN2rt6Vr2Out4openEPKj
+# Func Hash:
+694937218895689108
+# Num Counters:
+5
+# Counter Values:
+45
+18
+84
+3
+3
+
+_ZN2rt6Vr2Out4showERKNS_8Vr2SceneE
+# Func Hash:
+62306916222454268
+# Num Counters:
+5
+# Counter Values:
+63376
+7922
+7922
+2641
+2640
+
+_ZN2rt6Vr2Out5layerINS_5VideoEEEvRKT_i
+# Func Hash:
+29121667399738402
+# Num Counters:
+24
+# Counter Values:
+120911
+4388483
+16307584
+1728
+1728
+594490
+2293254
+2293254
+2038448
+53481472
+376832
+53444608
+192
+254806
+89790
+17198
+13057
+46
+17152
+9
+3
+53293056
+67264
+540696
+
+_ZN2rt6tgpgen14program_loadedERNS_3TgpE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+1
+
+_ZN2rt6tgpgen3runERNS_3TgpEy
+# Func Hash:
+328241676389127388
+# Num Counters:
+189
+# Counter Values:
+93
+132
+0
+18
+36
+24
+69
+78
+504
+0
+0
+0
+0
+0
+3
+0
+0
+0
+0
+3
+573
+315
+681
+24
+0
+0
+12
+0
+0
+3
+12
+18
+72
+9
+9
+0
+0
+6
+0
+0
+0
+0
+0
+90
+21
+21
+6
+99
+0
+0
+0
+720
+420
+0
+0
+12285
+669
+0
+3
+39
+39
+372
+0
+3648
+3648
+0
+6219
+582
+0
+171
+4029400
+0
+0
+0
+3
+291
+2538
+420
+237
+2538
+237
+93
+0
+15
+81
+705
+507
+912
+975
+237
+813
+3
+39
+0
+1458
+1080
+33
+0
+6
+0
+0
+39
+0
+18
+0
+0
+972
+138
+33
+522
+291
+162
+69
+3
+909
+294
+504
+0
+720
+213
+213
+6
+0
+15
+2427
+1221
+909
+720
+762
+39
+144
+2007
+129
+117
+588
+132
+0
+1035
+186
+0
+18
+18
+0
+3
+114
+3
+6
+6
+69
+36
+6
+12
+0
+42
+3
+12
+24
+6
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+4029397
+1317
+2538
+2427
+6
+483
+0
+132
+12
+12
+12
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+** External Symbol **:4029400
+
+_ZN2rt7Counter4drawERSt6vectorIjSaIjEE
+# Func Hash:
+87921304026830515
+# Num Counters:
+18
+# Counter Values:
+507008
+499086
+499086
+55412
+40743
+5745
+7922
+527
+527
+500512
+37697
+527
+0
+2898
+2898
+257970
+234438
+2898
+
+_ZN2rt7Counter4fontEv
+# Func Hash:
+3603319068717473
+# Num Counters:
+13
+# Counter Values:
+12
+34719
+196605
+196608
+3
+0
+3
+0
+0
+0
+0
+0
+0
+
+_ZN2rt7Counter4textEfffPKc
+# Func Hash:
+844982796643043921
+# Num Counters:
+4
+# Counter Values:
+273157
+273157
+217703
+31688
+
+_ZN2rt7IoBoard5writeEjh
+# Func Hash:
+331779887711946718
+# Num Counters:
+10
+# Counter Values:
+116
+1
+39580
+21663
+116
+0
+2
+7916
+113
+3
+
+_ZN2rt7Limiter3runEPfS1_i
+# Func Hash:
+1086468283268711472
+# Num Counters:
+15
+# Counter Values:
+391372
+6166968
+6129106
+9902387
+10219
+3773627
+346
+15902
+5185451
+9295
+313832
+2
+1
+2
+0
+
+_ZN2rt7M2Board10irq_updateEv
+# Func Hash:
+1124680650144255556
+# Num Counters:
+3
+# Counter Values:
+208612
+24922
+52153
+
+_ZN2rt7M2Board10read_dwordEj
+# Func Hash:
+414921813094401740
+# Num Counters:
+9
+# Counter Values:
+20083
+7686876
+1
+174642
+46012
+176717
+20100
+20083
+25912
+
+_ZN2rt7M2Board10vblank_endEv
+# Func Hash:
+238984484093187152
+# Num Counters:
+3
+# Counter Values:
+0
+7922
+0
+
+_ZN2rt7M2Board10write_byteEjh
+# Func Hash:
+391331302518164696
+# Num Counters:
+7
+# Counter Values:
+21661
+254
+2
+0
+21659
+2
+0
+
+_ZN2rt7M2Board10write_wordEjt
+# Func Hash:
+391331302518164696
+# Num Counters:
+7
+# Counter Values:
+3352987
+484
+2305162
+943718
+104107
+0
+526899
+
+_ZN2rt7M2Board11ram_writtenEjjj
+# Func Hash:
+927205940025628555
+# Num Counters:
+12
+# Counter Values:
+0
+513002
+0
+15572
+10250
+47430
+23715
+93
+183093
+536717
+361410
+329378
+
+_ZN2rt7M2Board11write_dwordEjj
+# Func Hash:
+650973722028068667
+# Num Counters:
+9
+# Counter Values:
+13952444
+9269565
+8099722
+66090
+33472
+629146
+7437103
+974
+17604
+
+_ZN2rt7M2Board12vblank_startEv
+# Func Hash:
+567185241476262306
+# Num Counters:
+5
+# Counter Values:
+7922
+7922
+0
+0
+7921
+
+_ZN2rt7M2Board15uart_shift_doneEv
+# Func Hash:
+1096621588029169174
+# Num Counters:
+5
+# Counter Values:
+3408
+3408
+319
+3089
+3408
+
+_ZN2rt7M2Board15uart_write_dataEh
+# Func Hash:
+897330789567673619
+# Num Counters:
+8
+# Counter Values:
+3408
+3408
+3408
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+0
+0
+
+_ZN2rt7M2Board5flagsEj
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+43766
+
+_ZN2rt7M2Board6ImagesD2Ev
+# Func Hash:
+5832819472904398
+# Num Counters:
+10
+# Counter Values:
+12
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt7M2Board6attachERNS_3CpuERNS_8LockstepE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+_ZN2rt7M2Board7sceneryEv
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+7922
+
+_ZN2rt7M2Board8dev_readEjj
+# Func Hash:
+446858651729064764
+# Num Counters:
+19
+# Counter Values:
+163864
+0
+13612
+0
+0
+0
+4544
+0
+7756
+0
+0
+0
+0
+0
+130037
+0
+7915
+0
+0
+
+_ZN2rt7M2Board9dev_writeEjjj
+# Func Hash:
+449664062712509610
+# Num Counters:
+31
+# Counter Values:
+97788
+2
+718077
+0
+6572710
+100674
+0
+1
+20375
+20449
+1
+2272
+7701
+4
+4
+4
+4
+0
+21663
+0
+0
+0
+7926
+13737
+3419
+1
+0
+0
+3408
+1
+13633
+
+_ZN2rt7M2Board9read_byteEj
+# Func Hash:
+567185242236399217
+# Num Counters:
+6
+# Counter Values:
+26123
+164075
+71129
+26123
+137952
+0
+
+_ZN2rt7M2Board9read_wordEj
+# Func Hash:
+567185239619907822
+# Num Counters:
+6
+# Counter Values:
+0
+0
+11067
+0
+0
+0
+
+_ZN2rt7M2BoardC2ENS0_6ImagesE
+# Func Hash:
+1064215329157812979
+# Num Counters:
+107
+# Counter Values:
+384
+192
+6
+6
+768
+24
+6
+3072
+3072
+12
+12
+6
+6
+6
+6
+6
+6
+6
+3145728
+1536
+96
+96
+768
+24
+24
+3
+3
+3
+3
+12
+36
+3
+3
+3
+12
+24576
+12288
+4608
+384
+384
+96
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt7inflateEPKhjRSt6vectorIhSaIhEE
+# Func Hash:
+68012983261723962
+# Num Counters:
+49
+# Counter Values:
+34470
+733062
+34470
+733062
+34470
+733062
+114389208
+231525
+244269
+7685766
+29283579
+38220
+0
+0
+0
+0
+7683468
+475263
+3405
+558
+41550
+15
+0
+2298
+90
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt8GameLoop11SoundPacket7executeEv
+# Func Hash:
+647943847172326890
+# Num Counters:
+6
+# Counter Values:
+7922
+7922
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+0
+0
+
+_ZN2rt8GameLoop11SoundPacketC2EOS1_
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+15844
+15844
+
+_ZN2rt8GameLoop22run_frame_sound_packetERKNS_6InputsE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+7922
+
+_ZN2rt8GameLoop24run_frame_deferred_soundERKNS_6InputsE
+# Func Hash:
+480846570484905463
+# Num Counters:
+23
+# Counter Values:
+7922
+0
+0
+0
+0
+7922
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+4
+1
+_ZN2rt7M2Board7sceneryEv:7922
+0
+0
+0
+
+_ZN2rt8GameLoop5probeEv
+# Func Hash:
+213451496240978601
+# Num Counters:
+30
+# Counter Values:
+0
+0
+316880
+855576
+7922
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+8
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt8GameLoopC2ENS_7M2Board6ImagesEb
+# Func Hash:
+910490222493812518
+# Num Counters:
+30
+# Counter Values:
+3
+3
+0
+0
+0
+0
+0
+0
+0
+3
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+7
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt8GeoPtr164readEPtj
+# Func Hash:
+694937219948245338
+# Num Counters:
+5
+# Counter Values:
+145904436
+24821754
+24821754
+0
+0
+
+_ZN2rt8Lockstep12add_callbackEySt8functionIFvvEE
+# Func Hash:
+798733567853225138
+# Num Counters:
+4
+# Counter Values:
+3425
+34
+1175861
+8
+
+_ZN2rt8Lockstep12refresh_nextEv
+# Func Hash:
+536873290342818993
+# Num Counters:
+4
+# Counter Values:
+2380019
+2372094
+2372094
+0
+
+_ZN2rt8Lockstep5applyEv
+# Func Hash:
+828879792045556684
+# Num Counters:
+83
+# Counter Values:
+2364167
+1175864
+0
+0
+0
+1175864
+1175864
+1175858
+0
+1175864
+1192636
+6
+0
+1188303
+0
+9050
+285
+0
+285
+0
+0
+285
+0
+0
+0
+285
+285
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+2
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+4
+0
+4
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoop5probeEvE3$_0E9_M_invokeERKSt9_Any_data:1172453
+arcday/engine/src/runtime/m2_board.cpp;_ZNSt17_Function_handlerIFvvEZN2rt7M2Board15uart_write_dataEhE3$_0E9_M_invokeERKSt9_Any_data:3408
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL7waitingERNS2_5PartsERNS1_8GameLoopEE3$_1E9_M_invokeERKSt9_Any_data:2
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoopC1ENS1_7M2Board6ImagesEbE3$_0E9_M_invokeERKSt9_Any_data:1
+4
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoop5probeEvE3$_0E10_M_managerERSt9_Any_dataRKS5_St18_Manager_operation:1172453
+arcday/engine/src/runtime/m2_board.cpp;_ZNSt17_Function_handlerIFvvEZN2rt7M2Board15uart_write_dataEhE3$_0E10_M_managerERSt9_Any_dataRKS5_St18_Manager_operation:3408
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL7waitingERNS2_5PartsERNS1_8GameLoopEE3$_1E10_M_managerERSt9_Any_dataRKS9_St18_Manager_operation:2
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoopC1ENS1_7M2Board6ImagesEbE3$_0E10_M_managerERSt9_Any_dataRKS7_St18_Manager_operation:1
+0
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+6
+0
+0
+0
+0
+0
+0
+
+_ZN2rt8Lockstep7on_takeEPvijb
+# Func Hash:
+1083424331486438026
+# Num Counters:
+12
+# Counter Values:
+12459
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN2rt8LockstepC2ERNS_3CpuE
+# Func Hash:
+844982798245712258
+# Num Counters:
+4
+# Counter Values:
+3
+0
+0
+0
+
+_ZN2rt8TgpBoard10coproctl_wEjj
+# Func Hash:
+135188635658164345
+# Num Counters:
+7
+# Counter Values:
+2024
+2
+1
+1
+0
+0
+0
+
+_ZN2rt8TgpBoard14fifo_out_emptyEv
+# Func Hash:
+1063705160746808702
+# Num Counters:
+3
+# Counter Values:
+1
+1
+1
+
+_ZN2rt8TgpBoard15function_port_wEjj
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+9269565
+
+_ZN2rt8TgpBoard5geo_wEjj
+# Func Hash:
+1031809830663228533
+# Num Counters:
+8
+# Counter Values:
+702565
+7754
+7758
+0
+702437
+0
+0
+52566
+
+_ZN2rt8TgpBoard5mem_rEj
+# Func Hash:
+238984481558059729
+# Num Counters:
+3
+# Counter Values:
+0
+6880375
+0
+
+_ZN2rt8TgpBoard5mem_wEjj
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+291070
+291070
+
+_ZN2rt8TgpBoard6fifo_rEv
+# Func Hash:
+567185238769509224
+# Num Counters:
+5
+# Counter Values:
+7686876
+3854757
+3854757
+0
+0
+
+_ZN2rt8TgpBoard6fifo_wEj
+# Func Hash:
+287486628383550240
+# Num Counters:
+5
+# Counter Values:
+14051094
+2012
+12
+0
+0
+
+_ZN2rt8TgpBoard7run_tgpEv
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+174642
+174642
+
+_ZN2rt8TgpBoard8buffer_wEjjj
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+97788
+
+_ZN2rt8TgpBoard8push_geoEj
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+7275147
+0
+0
+
+_ZN2rt8TgpBoard9geo_prg_wEj
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+6572710
+6572710
+
+_ZN2rt8TgpBoardC2ERKSt6vectorIhSaIhEES5_
+# Func Hash:
+807125720649895392
+# Num Counters:
+20
+# Counter Values:
+9
+9
+3069
+12285
+3069
+3069
+98304
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+1
+513:3
+1
+513:3
+
+_ZN2rt8Vr2SceneD2Ev
+# Func Hash:
+5832818671957163
+# Num Counters:
+10
+# Counter Values:
+3
+3
+3
+3
+3
+3
+3
+2
+0
+0
+
+_ZN2rt8WordFifo9push_backEj
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+23320659
+0
+
+_ZN2rt8vr2_makeERKNS_8VideoMemEPKhPKji
+# Func Hash:
+1083424333633131667
+# Num Counters:
+11
+# Counter Values:
+20
+12480
+12480
+9584
+780
+0
+260
+10
+5
+0
+7139
+
+_ZN2rt9vr2_sceneERNS_8Vr2SceneESt4spanIKNS_7GeoPolyELj4294967295EEiRKNS_8VideoMemEiiPKh
+# Func Hash:
+803602703616539160
+# Num Counters:
+215
+# Counter Values:
+0
+65334
+2568729
+9850990
+0
+2568144
+2568591
+1217654
+2568006
+1217303
+1217559
+1217208
+0
+0
+0
+0
+0
+0
+1568016
+86594
+93253
+0
+0
+0
+1351075
+3037696
+815104
+50175
+40670122
+6766593
+29321484
+1217612
+788460
+522527
+788460
+0
+19641827
+10559224
+42
+4030817
+5561
+87360
+98001
+5561
+0
+3652608
+4052992
+4586
+975
+3447
+1286470
+1058
+3447
+25998677
+24756
+2255531
+19800
+8213540
+1058
+3444
+3447
+0
+57142247
+12378
+314571
+0
+0
+0
+14933
+272
+25998677
+25998677
+0
+236474
+314451
+0
+57142247
+30251860
+31143570
+32667
+12553512
+6699477
+0
+0
+249
+616
+243
+538
+401
+23766
+10469071
+10469071
+23766
+122
+252
+412
+126
+21507
+10468978
+2377667
+10469071
+10469071
+20480
+15844
+7922
+7922
+122
+252
+93
+127
+10351211
+0
+7922
+8745280
+127
+8091404
+7922
+0
+10469032
+6369434
+39
+0
+36
+36
+7488
+0
+7491
+7922
+5
+7922
+0
+95
+7071
+420
+0
+7922
+0
+0
+7922
+0
+0
+33792
+3072
+3
+0
+3
+0
+3
+3
+3
+3
+3
+3
+3
+3
+0
+0
+12288
+0
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+0
+0
+0
+2204306
+10283445
+3
+0
+491995
+31143570
+31143570
+22896036
+23169050
+7922
+0
+185626
+8091404
+185626
+377
+5112
+5468
+5468
+449
+1927909
+1927909
+32547
+6009234
+8091404
+8213540
+6744037
+6744037
+8091404
+10469071
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+2
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+5
+0
+0
+0
+0
+0
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+7
+513:18
+9:3
+17:3
+33:3
+65:3
+129:3
+257:3
+1
+513:7922
+
+_ZN3gen3runERNS_3EnvE
+# Func Hash:
+844655369500682057
+# Num Counters:
+27
+# Counter Values:
+47427
+47412
+4620
+1830
+47412
+196608
+1769472
+2958
+108
+7922
+7922
+3
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2976
+241077
+7922
+7922
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+** External Symbol **:7922
+
+_ZN3snd10SoundBoard12render_fm_toEy
+# Func Hash:
+927205941974185488
+# Num Counters:
+9
+# Counter Values:
+7642969
+87142
+7922
+280254
+366403
+280239
+0
+0
+0
+
+_ZN3snd10SoundBoard13render_pcm_toEy
+# Func Hash:
+421769327550442636
+# Num Counters:
+12
+# Counter Values:
+6140115
+87142
+7922
+7951
+7951
+7951
+7951
+7953
+7951
+0
+0
+0
+
+_ZN3snd10SoundBoard14ymfm_set_timerEji
+# Func Hash:
+451013258984039892
+# Num Counters:
+12
+# Counter Values:
+238813
+0
+119463
+1
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+3
+0
+0
+0
+
+_ZN3snd10SoundBoard4readEj
+# Func Hash:
+290495007918665508
+# Num Counters:
+8
+# Counter Values:
+1008816
+0
+0
+3996514
+1008816
+3408
+3408
+3408
+
+_ZN3snd10SoundBoard4sendEPKhj
+# Func Hash:
+830533410810819512
+# Num Counters:
+9
+# Counter Values:
+3303
+0
+105
+7922
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+0
+0
+
+_ZN3snd10SoundBoard5writeEjt
+# Func Hash:
+128035615731485777
+# Num Counters:
+28
+# Counter Values:
+42933
+12391
+42933
+0
+1184564
+513497
+1184564
+72
+119437
+119437
+3219945
+239018
+1227497
+1227497
+525888
+1227497
+0
+5
+26
+1227497
+1226658
+6305
+9
+3
+6305
+2
+2
+2882625
+
+_ZN3snd10SoundBoard6run_toEy
+# Func Hash:
+798733567223381365
+# Num Counters:
+4
+# Counter Values:
+7922
+7922
+0
+0
+
+_ZN3snd10SoundBoard7advanceEd
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+7922
+
+_ZN3snd10SoundBoardC2ERKSt6vectorIhSaIhEES5_S5_
+# Func Hash:
+100354218839802836
+# Num Counters:
+29
+# Counter Values:
+21
+21
+3
+3
+3
+3
+3
+3
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN3snd5Sched5applyEv
+# Func Hash:
+1146859546312017209
+# Num Counters:
+15
+# Counter Values:
+284171
+122871
+122871
+122871
+161306
+161300
+161306
+3408
+0
+0
+0
+0
+0
+0
+3408
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+3
+3
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard14ymfm_set_timerEjiE3$_0E9_M_invokeERKSt9_Any_data:119461
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard4sendEPKhjE3$_0E9_M_invokeERKSt9_Any_data:3408
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL5soundERNS2_5PartsERN3snd10SoundBoardEE3$_1E9_M_invokeERKSt9_Any_data:2
+3
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard14ymfm_set_timerEjiE3$_0E10_M_managerERSt9_Any_dataRKS5_St18_Manager_operation:119461
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard4sendEPKhjE3$_0E10_M_managerERSt9_Any_dataRKS7_St18_Manager_operation:3408
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL5soundERNS2_5PartsERN3snd10SoundBoardEE3$_1E10_M_managerERSt9_Any_dataRKSA_St18_Manager_operation:2
+0
+
+_ZN3snd6Cpu68k2r8Ej
+# Func Hash:
+798733566408009235
+# Num Counters:
+4
+# Counter Values:
+5788597
+105207
+9410
+4002808
+
+_ZN3snd6Cpu68k3r16Ej
+# Func Hash:
+287486627854280522
+# Num Counters:
+5
+# Counter Values:
+14312777
+369616
+0
+0
+0
+
+_ZN3snd6Cpu68k3r16Ej
+# Func Hash:
+971686722160822752
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+_ZN3snd6Cpu68k3w16Ejj
+# Func Hash:
+1124680651882813910
+# Num Counters:
+3
+# Counter Values:
+14081853
+0
+0
+
+_ZN3snd6Cpu68k5dev_wEjtt
+# Func Hash:
+783881052463996650
+# Num Counters:
+4
+# Counter Values:
+3219912
+1174
+3219912
+33
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+1
+_ZN3snd10SoundBoard5writeEjt:3219912
+1
+_ZN3snd10SoundBoard5writeEjt:33
+
+_ZN3snd6Cpu68k5resetEv
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+_ZN3snd6Cpu68k6dev_r8Ej
+# Func Hash:
+491275434898903685
+# Num Counters:
+3
+# Counter Values:
+4002808
+4002808
+3996514
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN3snd10SoundBoard4readEj:3996514
+
+_ZN3snd6Cpu68k6set_srEj
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+30852
+0
+
+_ZN3snd6Cpu68k8take_irqEi
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+3408
+0
+
+_ZN3snd8MultiPcm10write_slotERNS0_4SlotEih
+# Func Hash:
+1029578618154588213
+# Num Counters:
+20
+# Counter Values:
+0
+0
+341147
+6317
+12610
+1240107
+0
+682294
+12
+6305
+6691
+184560
+2855
+332883
+6305
+1170
+7277
+3780
+2492
+9910
+
+_ZN3snd8MultiPcm11init_sampleERNS0_6SampleEj
+# Func Hash:
+119627218036549773
+# Num Counters:
+61
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+6305
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN3snd8MultiPcm17catch_up_selectedEi
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+1226658
+1226658
+
+_ZN3snd8MultiPcm23envelope_generator_calcERNS0_4SlotE
+# Func Hash:
+526279453538594045
+# Num Counters:
+11
+# Counter Values:
+9160
+9160
+9160
+0
+37
+3536
+0
+48
+293
+5624
+8585
+
+_ZN3snd8MultiPcm25envelope_generator_updateERNS0_4SlotE
+# Func Hash:
+124721839356704087
+# Num Counters:
+12
+# Counter Values:
+61319269
+0
+9160
+1242772
+60067337
+0
+9123
+9160
+918
+0
+0
+0
+
+_ZN3snd8MultiPcm5voiceILb0EEEvRNS0_4SlotEPii
+# Func Hash:
+61598051145907992
+# Num Counters:
+42
+# Counter Values:
+112455
+112455
+0
+155
+112455
+0
+0
+155
+155
+0
+110991
+0
+0
+110991
+0
+0
+0
+0
+0
+0
+0
+110991
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+155
+0
+1468
+112439
+112439
+112455
+112455
+155
+
+_ZN3snd8MultiPcm5voiceILb1EEEvRNS0_4SlotEPii
+# Func Hash:
+108779335374242488
+# Num Counters:
+40
+# Counter Values:
+175220754
+1206059
+113902403
+61319269
+102466634
+5551702
+1197792
+0
+33618658
+1128091
+0
+33618658
+0
+0
+0
+0
+0
+0
+1128091
+33618658
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1197792
+1128091
+39521369
+163570488
+163570488
+174947140
+113902403
+1104451
+
+_ZN3snd8MultiPcm5writeEjh
+# Func Hash:
+567185238728576608
+# Num Counters:
+6
+# Counter Values:
+2980882
+1227497
+525888
+1227497
+1227497
+1227497
+
+_ZN3snd8MultiPcm8catch_upEii
+# Func Hash:
+798733564312194977
+# Num Counters:
+5
+# Counter Values:
+1671914
+1614488
+155
+1197792
+1197792
+
+_ZN3snd8MultiPcm8generateEPfS1_i
+# Func Hash:
+99520440451714152
+# Num Counters:
+8
+# Counter Values:
+445256
+31804
+0
+12296074
+0
+14266
+15902
+15902
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:14266
+
+_ZN3snd8MultiPcm8lfo_initEv
+# Func Hash:
+303685790010197443
+# Num Counters:
+9
+# Counter Values:
+12288
+12288
+48
+768
+768
+384
+384
+384
+6
+
+_ZN3snd8MultiPcmC2EjPKhj
+# Func Hash:
+589371672158500196
+# Num Counters:
+24
+# Counter Values:
+1680
+378
+378
+6138
+12282
+12282
+6138
+6
+1530
+1530
+42
+42
+12288
+768
+5376
+5376
+168
+768
+6144
+360
+6144
+6
+768
+768
+
+_ZN4i96010lookup_regEt
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+4342534
+
+_ZN4i96012lookup_majorEh
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+70518
+
+_ZN4i9606decodeEjjj
+# Func Hash:
+1003461537583746434
+# Num Counters:
+67
+# Counter Values:
+1162844
+162
+0
+1262
+475
+13750
+0
+50862
+0
+0
+0
+0
+0
+0
+1162844
+51024
+0
+0
+0
+0
+0
+162
+2241785
+2241785
+2230830
+0
+2223357
+2171267
+10955
+7473
+0
+10955
+0
+2223357
+7473
+7473
+2171267
+26966
+25124
+2171267
+15796
+0
+7473
+0
+2171261
+0
+0
+0
+0
+0
+957399
+0
+0
+0
+9281
+13750
+309
+0
+955204
+475
+1262
+0
+0
+0
+2171267
+955193
+0
+
+_ZN4m68k11is_indirectERKNS_4InsnE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+349
+349
+
+_ZN4m68k6decodeEjRKSt8functionIFSt8optionalItEjEERNS_4InsnE
+# Func Hash:
+898336658223114352
+# Num Counters:
+213
+# Counter Values:
+6
+9
+101
+18
+0
+134
+0
+8
+0
+3890
+0
+0
+3890
+202
+0
+0
+0
+103
+1094
+0
+18
+0
+0
+63
+15
+0
+55
+57
+0
+106
+0
+0
+51
+0
+673
+0
+50
+0
+0
+0
+0
+0
+0
+18
+0
+77
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+6
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+195
+0
+0
+0
+286
+0
+0
+0
+137
+0
+0
+0
+0
+0
+0
+0
+0
+14
+0
+0
+23
+258
+69
+0
+8
+6
+0
+0
+0
+0
+0
+0
+32
+0
+0
+43
+0
+27
+0
+0
+349
+0
+0
+0
+0
+0
+0
+0
+0
+0
+27
+0
+0
+0
+0
+6
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+0
+0
+0
+0
+0
+172
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+208
+136
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+101
+943
+0
+3
+0
+0
+0
+0
+0
+0
+0
+30
+0
+50
+11
+88
+0
+18
+0
+0
+94
+0
+0
+18
+15
+0
+47
+0
+66
+40
+106
+106
+106
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+15
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:3890
+0
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:286
+0
+0
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:69
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:69
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:23
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:258
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:27
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:27
+0
+0
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:77
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:673
+
+_ZN4ymfm10fm_channelINS_18opn_registers_baseILb1EEEE12save_restoreERNS_16ymfm_saved_stateE
+# Func Hash:
+1096621590013681508
+# Num Counters:
+4
+# Counter Values:
+12
+0
+0
+0
+
+_ZN4ymfm11fm_operatorINS_18opn_registers_baseILb1EEEE12save_restoreERNS_16ymfm_saved_stateE
+# Func Hash:
+536873293986372656
+# Num Counters:
+3
+# Counter Values:
+48
+0
+0
+
+_ZN4ymfm11fm_operatorINS_18opn_registers_baseILb1EEEE14clock_keystateEj
+# Func Hash:
+93478047199828639
+# Num Counters:
+8
+# Counter Values:
+2867712
+0
+0
+0
+0
+0
+0
+0
+
+_ZN4ymfm11fm_operatorINS_18opn_registers_baseILb1EEEE7prepareEv
+# Func Hash:
+382993475055910911
+# Num Counters:
+2
+# Counter Values:
+2867712
+0
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE12save_restoreERNS_16ymfm_saved_stateE
+# Func Hash:
+567185242469396162
+# Num Counters:
+4
+# Counter Values:
+12
+48
+2
+0
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE12update_timerEjji
+# Func Hash:
+470088714534218520
+# Num Counters:
+4
+# Counter Values:
+238806
+119349
+119464
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+1
+_ZThn4_N3snd10SoundBoard14ymfm_set_timerEji:119464
+1
+_ZThn4_N3snd10SoundBoard14ymfm_set_timerEji:119349
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE17engine_mode_writeEh
+# Func Hash:
+170957022131388415
+# Num Counters:
+1
+# Counter Values:
+119346
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14ymfm_interface26ymfm_sync_check_interruptsEv:119346
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE20engine_timer_expiredEj
+# Func Hash:
+894949969957937731
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+119463
+119463
+0
+0
+119463
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+0
+1
+_ZN4ymfm14ymfm_interface26ymfm_sync_check_interruptsEv:119463
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE23engine_check_interruptsEv
+# Func Hash:
+212526876123949159
+# Num Counters:
+2
+# Counter Values:
+238812
+238684
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14ymfm_interface15ymfm_update_irqEb:238684
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE5clockEj
+# Func Hash:
+325048439313627319
+# Num Counters:
+15
+# Counter Values:
+0
+2867712
+0
+2867712
+0
+45905346
+716928
+0
+0
+716928
+716928
+7650891
+119488
+2550296
+7531405
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE5resetEv
+# Func Hash:
+742169493291671192
+# Num Counters:
+4
+# Counter Values:
+1536
+18
+72
+3
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+1
+_ZN4ymfm14ymfm_interface26ymfm_sync_check_interruptsEv:3
+1
+_ZN4ymfm14ymfm_interface20ymfm_sync_mode_writeEh:3
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE5writeEth
+# Func Hash:
+356538119492510199
+# Num Counters:
+6
+# Counter Values:
+48
+48
+119343
+164
+12
+12
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14ymfm_interface20ymfm_sync_mode_writeEh:119343
+
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEEC2ERNS_14ymfm_interfaceE
+# Func Hash:
+477345295334378284
+# Num Counters:
+18
+# Counter Values:
+15
+69
+72
+72
+72
+3072
+18
+18
+72
+0
+0
+3
+0
+0
+0
+0
+0
+0
+
+_ZN4ymfm14ymfm_interface12ymfm_is_busyEv
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+1008816
+
+_ZN4ymfm14ymfm_interface15ymfm_update_irqEb
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+238684
+
+_ZN4ymfm14ymfm_interface17ymfm_set_busy_endEj
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+119509
+
+_ZN4ymfm14ymfm_interface20ymfm_sync_mode_writeEh
+# Func Hash:
+170957022131388415
+# Num Counters:
+1
+# Counter Values:
+119346
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE17engine_mode_writeEh:119346
+
+_ZN4ymfm14ymfm_interface26ymfm_sync_check_interruptsEv
+# Func Hash:
+170957022131388415
+# Num Counters:
+1
+# Counter Values:
+238812
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE23engine_check_interruptsEv:238812
+
+_ZN4ymfm16ymfm_saved_state12save_restoreIA512_hEEvRT_
+# Func Hash:
+391331299916171599
+# Num Counters:
+6
+# Counter Values:
+0
+1024
+1024
+0
+0
+2
+
+_ZN4ymfm16ymfm_saved_state12save_restoreINS_14envelope_stateEEEvRT_
+# Func Hash:
+567185240851767929
+# Num Counters:
+4
+# Counter Values:
+48
+48
+0
+0
+
+_ZN4ymfm16ymfm_saved_state12save_restoreIhEEvRT_
+# Func Hash:
+567185240851767929
+# Num Counters:
+4
+# Counter Values:
+162
+162
+0
+0
+
+_ZN4ymfm16ymfm_saved_state7restoreERj
+# Func Hash:
+1096621588666191211
+# Num Counters:
+5
+# Counter Values:
+52
+52
+52
+52
+52
+
+_ZN4ymfm16ymfm_saved_state7restoreERs
+# Func Hash:
+238984482720105921
+# Num Counters:
+3
+# Counter Values:
+36
+36
+36
+
+_ZN4ymfm16ymfm_saved_state7restoreERt
+# Func Hash:
+238984482720105921
+# Num Counters:
+3
+# Counter Values:
+52
+52
+52
+
+_ZN4ymfm18opn_registers_baseILb1EE12save_restoreERNS_16ymfm_saved_stateE
+# Func Hash:
+146835647075900052
+# Num Counters:
+2
+# Counter Values:
+2
+0
+
+_ZN4ymfm18opn_registers_baseILb1EE18compute_phase_stepEjjRKNS_12opdata_cacheEi
+# Func Hash:
+431494654108067943
+# Num Counters:
+3
+# Counter Values:
+2867760
+0
+0
+
+_ZN4ymfm18opn_registers_baseILb1EE19cache_operator_dataEjjRNS_12opdata_cacheE
+# Func Hash:
+177584448276594087
+# Num Counters:
+11
+# Counter Values:
+2867760
+0
+2867712
+0
+0
+0
+0
+2867760
+2867760
+2867760
+2867760
+
+_ZN4ymfm18opn_registers_baseILb1EE19clock_noise_and_lfoEv
+# Func Hash:
+619802543918549018
+# Num Counters:
+6
+# Counter Values:
+5042
+7645849
+107687
+3824804
+3823509
+3824804
+
+_ZN4ymfm18opn_registers_baseILb1EE5writeEthRjS2_
+# Func Hash:
+1080275685735851676
+# Num Counters:
+9
+# Counter Values:
+0
+164
+164
+0
+0
+12
+12
+0
+6
+
+_ZN4ymfm6ym261210write_dataEh
+# Func Hash:
+1138669269396466905
+# Num Counters:
+5
+# Counter Values:
+119437
+2
+0
+0
+119435
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14ymfm_interface17ymfm_set_busy_endEj:119437
+
+_ZN4ymfm6ym261212save_restoreERNS_16ymfm_saved_stateE
+# Func Hash:
+536873293986372656
+# Num Counters:
+3
+# Counter Values:
+2
+0
+0
+
+_ZN4ymfm6ym26124readEj
+# Func Hash:
+1003929212121976578
+# Num Counters:
+3
+# Counter Values:
+1008816
+1008816
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14ymfm_interface12ymfm_is_busyEv:1008816
+
+_ZN4ymfm6ym26125resetEv
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+_ZN4ymfm6ym26125writeEjh
+# Func Hash:
+515008863154779108
+# Num Counters:
+6
+# Counter Values:
+72
+119437
+119437
+72
+72
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14ymfm_interface17ymfm_set_busy_endEj:72
+
+_ZN4ymfm6ym2612C2ERNS_14ymfm_interfaceE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+_ZN4ymfm6ym34388generateEPNS_11ymfm_outputILi2EEEj
+# Func Hash:
+854638107058976788
+# Num Counters:
+10
+# Counter Values:
+0
+0
+15301782
+45905346
+0
+0
+7650891
+280254
+0
+0
+
+_ZN5Times3sayEPKc
+# Func Hash:
+1063705161908944610
+# Num Counters:
+3
+# Counter Values:
+112
+112
+112
+
+_ZN5tools10load_nvramERN2rt8GameLoopERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+599005162965498959
+# Num Counters:
+7
+# Counter Values:
+1
+0
+0
+0
+0
+0
+0
+
+_ZN5tools6Script4loadERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+92461355056542794
+# Num Counters:
+70
+# Counter Values:
+4115
+12
+4112
+4103
+4103
+4100
+4100
+4100
+0
+0
+4100
+4100
+4100
+4100
+0
+4100
+0
+4100
+4100
+4100
+4100
+4100
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6sndgen3runERNS_3EnvE
+# Func Hash:
+171629052912731658
+# Num Counters:
+8
+# Counter Values:
+7614
+150282
+48708051
+48565383
+161306
+3958069
+7922
+7614
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+29
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE20ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:12154264
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE58ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:9248382
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE15ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:4164558
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE57ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:3943641
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE48ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:3943638
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE27ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:2485109
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE38ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:2002254
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE55ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:1234648
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE65ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:1200313
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE15ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:1147108
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE64ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:1135607
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE20ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:1077055
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE33ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:904898
+model2/snd68k.cpp;_ZN12_GLOBAL__N_16searchERNS_1IERN3snd6Cpu68kERNS2_5SchedE:776162
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE56ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:554311
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE22ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:537130
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE81ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:344207
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE17ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:184577
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE63ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:177262
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE20ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:124845
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE63ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:100512
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE60ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:57068
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE67ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:55785
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE63ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:51634
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE60ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:36487
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE62ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:16822
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE60ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:6834
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE18ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:6203
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE73ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE:3583
+
+_ZN6sndgen8has_codeEj
+# Func Hash:
+1063705162462123496
+# Num Counters:
+3
+# Counter Values:
+7922
+7922
+0
+
+_ZN7daytona10RacingLine4makeIN2rt7M2BoardEEEvRT_ifffRSt6vectorINS_8LineQuadESaIS7_EE
+# Func Hash:
+186934833054594139
+# Num Counters:
+22
+# Counter Values:
+137335
+3440
+84108
+10980
+87840
+34372
+284920
+183049
+813
+179389
+3660
+3658
+3660
+3660
+3660
+172069
+63417
+92957
+49939
+68748
+110641
+36600
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+1
+_ZN2rt7M2Board10read_dwordEj:3660
+1
+_ZN2rt7M2Board10read_dwordEj:10980
+
+_ZN7daytona10RacingLine4openEi
+# Func Hash:
+356139179080977965
+# Num Counters:
+34
+# Counter Values:
+0
+1
+3791
+3791
+7582
+0
+0
+2530
+0
+1236
+2
+3658
+13
+0
+12
+0
+1
+1
+0
+0
+2
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+295
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+0
+0
+
+_ZN7daytona10RacingLine5wordsERKSt6vectorINS_8LineQuadESaIS2_EERS1_IjSaIjEE
+# Func Hash:
+290495009625764685
+# Num Counters:
+5
+# Counter Values:
+1053748
+263437
+3660
+3660
+263437
+
+_ZN7daytona10RacingLine6cameraEPKf
+# Func Hash:
+1111451244497087798
+# Num Counters:
+8
+# Counter Values:
+357102
+119034
+88907
+61640
+3660
+9699
+3660
+3660
+
+_ZN7daytona10RacingLineD2Ev
+# Func Hash:
+1124680653258158719
+# Num Counters:
+3
+# Counter Values:
+0
+2
+3
+
+_ZN7daytona7Speaker4openEdd
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+_ZN7daytona7Speaker4playERKSt6vectorIfSaIfEES5_
+# Func Hash:
+732465146604682279
+# Num Counters:
+15
+# Counter Values:
+12288224
+12296074
+7850
+12288224
+6148037
+7354
+568
+7922
+7922
+565
+565
+73
+91
+0
+0
+
+_ZN7daytona7outwardISt6vectorIN2rt7GeoPolyESaIS3_EES1_INS2_7Vr2MoveESaIS6_EEEEvRT_iifRT0_
+# Func Hash:
+447820562358150313
+# Num Counters:
+40
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK2rt3Zip4readERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+579340083704721985
+# Num Counters:
+50
+# Counter Values:
+143917056
+90
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+_ZNK2rt4Menu6choiceEPKc
+# Func Hash:
+431494656919539458
+# Num Counters:
+3
+# Counter Values:
+72912
+72912
+72912
+
+_ZNK2rt5Video9gpu_polysEv
+# Func Hash:
+382993475055910911
+# Num Counters:
+2
+# Counter Values:
+15169
+0
+
+_ZNK2rt6GeoPtr2atEv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+1196160905
+0
+0
+
+_ZNK2rt7M2Board12in_idle_loopEv
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+1172456
+
+_ZNK2rt8TgpBoard5geo_rEj
+# Func Hash:
+1063705162558100101
+# Num Counters:
+3
+# Counter Values:
+13612
+0
+13612
+
+_ZNK3snd10SoundBoard13voice_channelEjh
+# Func Hash:
+650973720352358742
+# Num Counters:
+9
+# Counter Values:
+96087
+89793
+52936
+52826
+50291
+6294
+6524
+230
+6305
+
+_ZNK4ymfm10fm_channelINS_18opn_registers_baseILb1EEEE6asleepEv
+# Func Hash:
+31819175924574039
+# Num Counters:
+8
+# Counter Values:
+2867712
+2867712
+2867712
+2867712
+716928
+716928
+716928
+2867712
+
+_ZNK5tools6Script2atEy
+# Func Hash:
+149701497523937506
+# Num Counters:
+22
+# Counter Values:
+320
+70
+40
+11100505
+70
+26443
+26413
+9551
+16862
+26413
+11432
+5430
+16862
+5420
+0
+5430
+0
+7922
+10176401
+40
+40
+40
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+4
+1
+5:26413
+1
+5:16862
+1
+5:5430
+2
+4:60
+5:10
+
+_ZNKSt19istreambuf_iteratorIcSt11char_traitsIcEE5equalERKS2_
+# Func Hash:
+1152821768052141403
+# Num Counters:
+9
+# Counter Values:
+45266894
+45261359
+0
+5
+0
+5535
+0
+45266894
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+1
+** External Symbol **:5535
+0
+
+_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareEjjPKc
+# Func Hash:
+480234099935020096
+# Num Counters:
+4
+# Counter Values:
+4146
+4146
+0
+6
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+2
+6:4103
+4:43
+
+_ZNKSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE4findERS7_
+# Func Hash:
+219088261289974683
+# Num Counters:
+6
+# Counter Values:
+498
+90
+90
+297
+297
+0
+
+_ZNKSt9basic_iosIcSt11char_traitsIcEE5widenEc
+# Func Hash:
+543243708862749142
+# Num Counters:
+3
+# Counter Values:
+4112
+3
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+** External Symbol **:3
+
+_ZNSt11_Deque_baseIN2rt8GameLoop11SoundPacketESaIS2_EE15_M_create_nodesEPPS2_S6_
+# Func Hash:
+93478047547394857
+# Num Counters:
+6
+# Counter Values:
+3
+0
+3
+0
+0
+0
+
+_ZNSt11_Deque_baseIN2rt8GameLoop11SoundPacketESaIS2_EE17_M_initialize_mapEj
+# Func Hash:
+844982796950093491
+# Num Counters:
+4
+# Counter Values:
+3
+0
+0
+0
+
+_ZNSt11_Deque_baseIN2rt8GameLoop11SoundPacketESaIS2_EED2Ev
+# Func Hash:
+1124680653157207770
+# Num Counters:
+3
+# Counter Values:
+3
+3
+3
+
+_ZNSt11_Deque_baseISt4pairIyhESaIS1_EE15_M_create_nodesEPPS1_S5_
+# Func Hash:
+93478047547394857
+# Num Counters:
+6
+# Counter Values:
+3
+0
+3
+0
+0
+0
+
+_ZNSt11_Deque_baseISt4pairIyhESaIS1_EE17_M_initialize_mapEj
+# Func Hash:
+844982796950093491
+# Num Counters:
+4
+# Counter Values:
+3
+0
+0
+0
+
+_ZNSt11unique_lockISt5mutexE4lockEv
+# Func Hash:
+844982796950093491
+# Num Counters:
+4
+# Counter Values:
+32739
+0
+0
+0
+
+_ZNSt14_Function_baseD2Ev
+# Func Hash:
+491275431513543443
+# Num Counters:
+3
+# Counter Values:
+3
+3
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E10_M_managerERSt9_Any_dataRKS9_St18_Manager_operation:3
+
+_ZNSt15__new_allocatorIN2rt5CurveEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+3
+0
+0
+
+_ZNSt15__new_allocatorIN2rt5state3DueEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+2
+0
+0
+
+_ZNSt15__new_allocatorIN2rt6Vr2BoxEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+16
+0
+0
+
+_ZNSt15__new_allocatorIN2rt7GeoPolyEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+22
+0
+0
+
+_ZNSt15__new_allocatorIN2rt7Vr2QuadEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+38
+0
+0
+
+_ZNSt15__new_allocatorIN2rt8Lockstep5EventEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+42
+0
+0
+
+_ZNSt15__new_allocatorIN5tools6Script4LineEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+36
+0
+0
+
+_ZNSt15__new_allocatorIN7daytona10RacingLine1PEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+25
+0
+0
+
+_ZNSt15__new_allocatorIN7daytona8LineQuadEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+16
+0
+0
+
+_ZNSt15__new_allocatorIPN2rt8GameLoop11SoundPacketEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+3
+0
+0
+
+_ZNSt15__new_allocatorIPSt4pairIyhEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+3
+0
+0
+
+_ZNSt15__new_allocatorISt4pairIjjEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+42
+0
+0
+
+_ZNSt15__new_allocatorISt5arrayIjLj2EEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+19
+0
+0
+
+_ZNSt15__new_allocatorISt8functionIFvvEEE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+6
+0
+0
+
+_ZNSt15__new_allocatorIdE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+264
+0
+0
+
+_ZNSt15__new_allocatorIfE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+190147
+0
+0
+
+_ZNSt15__new_allocatorIjE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+280
+0
+0
+
+_ZNSt15__new_allocatorIsE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+6
+0
+0
+
+_ZNSt15__new_allocatorItE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+18
+0
+0
+
+_ZNSt15__new_allocatorIyE8allocateEjPKv
+# Func Hash:
+238984481941143025
+# Num Counters:
+3
+# Counter Values:
+3
+0
+0
+
+_ZNSt17_Temporary_bufferIN9__gnu_cxx17__normal_iteratorIPSt4pairIjjESt6vectorIS3_SaIS3_EEEES3_E5_ImplC2Ei
+# Func Hash:
+334492584641792719
+# Num Counters:
+5
+# Counter Values:
+3447
+0
+0
+3447
+0
+
+_ZNSt17_Temporary_bufferIN9__gnu_cxx17__normal_iteratorIPSt4pairIjjESt6vectorIS3_SaIS3_EEEES3_EC2ES8_i
+# Func Hash:
+1124680653157207770
+# Num Counters:
+3
+# Counter Values:
+605649
+3447
+0
+
+_ZNSt3mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN2rt3Zip5EntryESt4lessIS5_ESaISt4pairIKS5_S8_EEEixERSC_
+# Func Hash:
+591567703127371214
+# Num Counters:
+6
+# Counter Values:
+621
+111
+0
+111
+621
+621
+
+_ZNSt3mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEN2rt7Archive5EntryESt4lessIS5_ESaISt4pairIKS5_S8_EEEixERSC_
+# Func Hash:
+591567703127371214
+# Num Counters:
+6
+# Counter Values:
+621
+111
+0
+111
+621
+621
+
+_ZNSt3mapISt5arrayIjLj5EES0_IjLj3EESt4lessIS1_ESaISt4pairIKS1_S2_EEEixERS6_
+# Func Hash:
+980738354102957056
+# Num Counters:
+14
+# Counter Values:
+10004
+4133
+5871
+1797
+956
+859
+841
+859
+2727
+4133
+2727
+2727
+841
+956
+
+_ZNSt3mapIjN2rt4PickESt4lessIjESaISt4pairIKjS1_EEE7emplaceIJRS5_S1_EEES4_ISt17_Rb_tree_iteratorIS6_EbEDpOT_
+# Func Hash:
+619802544796473857
+# Num Counters:
+6
+# Counter Values:
+398958
+32667
+32547
+0
+200937
+200937
+
+_ZNSt3mapIjSt4pairIPKhjESt4lessIjESaIS0_IKjS3_EEEixERS6_
+# Func Hash:
+591567703127371214
+# Num Counters:
+6
+# Counter Values:
+103236
+10144
+10144
+10112
+51076
+51076
+
+_ZNSt5dequeIN2rt8GameLoop11SoundPacketESaIS2_EE12emplace_backIJS2_EEERS2_DpOT_
+# Func Hash:
+1124680652961176977
+# Num Counters:
+3
+# Counter Values:
+7546
+376
+376
+
+_ZNSt5dequeIN2rt8GameLoop11SoundPacketESaIS2_EE16_M_pop_front_auxEv
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+376
+0
+
+_ZNSt5dequeIN2rt8GameLoop11SoundPacketESaIS2_EE16_M_push_back_auxIJS2_EEEvDpOT_
+# Func Hash:
+238984482446926629
+# Num Counters:
+3
+# Counter Values:
+376
+92
+0
+
+_ZNSt5dequeIN2rt8GameLoop11SoundPacketESaIS2_EE17_M_reallocate_mapEjb
+# Func Hash:
+119402451626032867
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+92
+0
+0
+92
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+0
+0
+0
+
+_ZNSt5dequeIN2rt8GameLoop11SoundPacketESaIS2_EE19_M_destroy_data_auxESt15_Deque_iteratorIS2_RS2_PS2_ES8_
+# Func Hash:
+653247340475012704
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+
+_ZNSt5dequeIN2rt8GameLoop11SoundPacketESaIS2_EE9pop_frontEv
+# Func Hash:
+1124680653679132783
+# Num Counters:
+3
+# Counter Values:
+7546
+0
+376
+
+_ZNSt5dequeIN2rt8GameLoop11SoundPacketESaIS2_EED2Ev
+# Func Hash:
+784007058953177093
+# Num Counters:
+2
+# Counter Values:
+3
+0
+
+_ZNSt5dequeISt4pairIyhESaIS1_EE16_M_push_back_auxIJS1_EEEvDpOT_
+# Func Hash:
+238984482446926629
+# Num Counters:
+3
+# Counter Values:
+105
+24
+0
+
+_ZNSt5dequeISt4pairIyhESaIS1_EE17_M_reallocate_mapEjb
+# Func Hash:
+119402451626032867
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+24
+0
+0
+24
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+0
+0
+0
+
+_ZNSt6vectorIN2rt5CurveESaIS1_EE14_M_fill_assignEjRKS1_
+# Func Hash:
+896858937122392889
+# Num Counters:
+9
+# Counter Values:
+0
+0
+364
+3
+0
+7
+0
+7
+0
+
+_ZNSt6vectorIN2rt5CurveESaIS1_EEC2EjRKS1_RKS2_
+# Func Hash:
+798733567690066601
+# Num Counters:
+4
+# Counter Values:
+156
+3
+3
+0
+
+_ZNSt6vectorIN2rt5state3DueESaIS2_EE17_M_default_appendEj
+# Func Hash:
+289098736290875155
+# Num Counters:
+12
+# Counter Values:
+0
+0
+2
+0
+2
+2
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+_ZNSt6vectorIN2rt6Vr2BoxESaIS1_EE17_M_realloc_appendIJS1_EEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+16
+14
+14
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+6
+513:4
+17:2
+33:2
+65:2
+129:2
+257:2
+
+_ZNSt6vectorIN2rt7GeoPolyESaIS1_EE12emplace_backIJEEERS1_DpOT_
+# Func Hash:
+146835647075900052
+# Num Counters:
+2
+# Counter Values:
+10469057
+14
+
+_ZNSt6vectorIN2rt7GeoPolyESaIS1_EE17_M_default_appendEj
+# Func Hash:
+247671767453901392
+# Num Counters:
+10
+# Counter Values:
+0
+4217
+0
+2
+0
+2
+2
+0
+0
+0
+
+_ZNSt6vectorIN2rt7GeoPolyESaIS1_EE17_M_realloc_appendIJEEEvDpOT_
+# Func Hash:
+290495007608733219
+# Num Counters:
+5
+# Counter Values:
+6847
+14
+13
+0
+0
+
+_ZNSt6vectorIN2rt7GeoPolyESaIS1_EE7reserveEj
+# Func Hash:
+287486626621839880
+# Num Counters:
+5
+# Counter Values:
+5896
+7734
+6
+3
+0
+
+_ZNSt6vectorIN2rt7Vr2QuadESaIS1_EE14_M_move_assignEOS3_St17integral_constantIbLb1EE
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+15844
+0
+
+_ZNSt6vectorIN2rt7Vr2QuadESaIS1_EE17_M_realloc_appendIJS1_EEEvDpOT_
+# Func Hash:
+290495007608733219
+# Num Counters:
+5
+# Counter Values:
+1034
+38
+26
+0
+0
+
+_ZNSt6vectorIN2rt8Lockstep5EventESaIS2_EE17_M_realloc_insertIJRKS2_EEEvN9__gnu_cxx17__normal_iteratorIPS2_S4_EEDpOT_
+# Func Hash:
+484499721236328136
+# Num Counters:
+6
+# Counter Values:
+24573
+0
+42
+39
+0
+0
+
+_ZNSt6vectorIN2rt8Lockstep5EventESaIS2_EE6insertEN9__gnu_cxx17__normal_iteratorIPKS2_S4_EERS7_
+# Func Hash:
+656349719293565715
+# Num Counters:
+5
+# Counter Values:
+0
+42
+1172436
+3391
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+_ZNSt6vectorIN5tools6Script4LineESaIS2_EE11_S_relocateEPS2_S5_S5_RS3_
+# Func Hash:
+419242270379550204
+# Num Counters:
+4
+# Counter Values:
+0
+6141
+6141
+36
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+3
+6:6035
+5:90
+4:16
+
+_ZNSt6vectorIN5tools6Script4LineESaIS2_EE17_M_realloc_appendIJRKS2_EEEvDpOT_
+# Func Hash:
+11922953767505953
+# Num Counters:
+6
+# Counter Values:
+36
+33
+0
+0
+0
+0
+
+_ZNSt6vectorIN5tools6Script4LineESaIS2_EE9push_backERKS2_
+# Func Hash:
+146835647075900052
+# Num Counters:
+2
+# Counter Values:
+4064
+36
+
+_ZNSt6vectorIN5tools6Script4LineESaIS2_EED2Ev
+# Func Hash:
+567185239537934667
+# Num Counters:
+4
+# Counter Values:
+0
+4100
+3
+3
+
+_ZNSt6vectorIN7daytona10RacingLine1PESaIS2_EE17_M_realloc_appendIJS2_EEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+25
+23
+23
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+6
+513:13
+32:2
+64:2
+128:2
+256:2
+512:2
+
+_ZNSt6vectorIN7daytona8LineQuadESaIS1_EE17_M_realloc_appendIJRKS1_EEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+16
+14
+14
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+5
+513:6
+33:2
+65:2
+129:2
+257:2
+
+_ZNSt6vectorIN7daytona8LineQuadESaIS1_EED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+2
+
+_ZNSt6vectorISt4pairIjjESaIS1_EE17_M_realloc_appendIJS1_EEEvDpOT_
+# Func Hash:
+290495007608733219
+# Num Counters:
+5
+# Counter Values:
+24573
+42
+39
+0
+0
+
+_ZNSt6vectorISt4pairIjjESaIS1_EED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+_ZNSt6vectorISt5arrayIjLj2EESaIS1_EE14_M_fill_assignEjRKS1_
+# Func Hash:
+5832818619470190
+# Num Counters:
+10
+# Counter Values:
+3271151
+7104312
+49976
+19
+16
+5457
+2446
+5026
+4268
+2446
+
+_ZNSt6vectorISt5arrayIjLj2EESaIS1_EEC2EjRKS1_RKS2_
+# Func Hash:
+1096621590106085220
+# Num Counters:
+5
+# Counter Values:
+43632
+19
+19
+19
+0
+
+_ZNSt6vectorISt5arrayIjLj2EESaIS1_EED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+_ZNSt6vectorISt8functionIFvvEESaIS2_EE11_S_relocateEPS2_S5_S5_RS3_
+# Func Hash:
+515008860396841085
+# Num Counters:
+5
+# Counter Values:
+3
+3
+0
+6
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+_ZNSt6vectorISt8functionIFvvEESaIS2_EE12emplace_backIJS2_EEERS2_DpOT_
+# Func Hash:
+1124680653679132783
+# Num Counters:
+3
+# Counter Values:
+2
+2
+6
+
+_ZNSt6vectorISt8functionIFvvEESaIS2_EE17_M_realloc_appendIJS2_EEEvDpOT_
+# Func Hash:
+334492583084446082
+# Num Counters:
+5
+# Counter Values:
+6
+6
+3
+0
+0
+
+_ZNSt6vectorISt8functionIFvvEESaIS2_EE5clearEv
+# Func Hash:
+1138669269303798925
+# Num Counters:
+5
+# Counter Values:
+2
+2
+2
+2
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoopC1ENS1_7M2Board6ImagesEbE3$_0E10_M_managerERSt9_Any_dataRKS7_St18_Manager_operation:2
+
+_ZNSt6vectorIdSaIdEE17_M_realloc_appendIJRKdEEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+264
+240
+240
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+8
+513:72
+8:24
+16:24
+32:24
+64:24
+128:24
+256:24
+512:24
+
+_ZNSt6vectorIfSaIfEE14_M_fill_assignEjRKf
+# Func Hash:
+647472252932418307
+# Num Counters:
+10
+# Counter Values:
+3271151
+7104312
+49976
+19
+16
+5457
+2446
+5026
+4268
+2446
+
+_ZNSt6vectorIfSaIfEE17_M_realloc_appendIJfEEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+190128
+174284
+174284
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+9
+513:47532
+4:15844
+8:15844
+16:15844
+32:15844
+64:15844
+128:15844
+256:15844
+512:15844
+
+_ZNSt6vectorIfSaIfEEC2EjRKfRKS0_
+# Func Hash:
+1096621590106085220
+# Num Counters:
+5
+# Counter Values:
+43632
+19
+19
+19
+0
+
+_ZNSt6vectorIfSaIfEED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+_ZNSt6vectorIhSaIhEE13_M_assign_auxISt19istreambuf_iteratorIcSt11char_traitsIcEEEEvT_S7_St18input_iterator_tag
+# Func Hash:
+454850458829833036
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+3
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+0
+0
+
+_ZNSt6vectorIhSaIhEE14_M_fill_assignEjRKh
+# Func Hash:
+365650071601474964
+# Num Counters:
+9
+# Counter Values:
+58
+16
+5457
+2446
+2444
+5026
+4268
+2446
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+4
+1
+513:58
+10
+513:2192
+257:119
+9:65
+129:33
+65:19
+33:8
+17:4
+64:2
+3:1
+8:1
+18
+9:446
+1:313
+3:254
+17:253
+2:246
+5:162
+4:158
+6:134
+7:125
+33:113
+8:96
+65:47
+16:34
+257:23
+129:18
+513:15
+32:6
+64:3
+11
+513:4484
+9:349
+257:132
+129:25
+65:14
+17:9
+33:6
+3:4
+8:1
+64:1
+512:1
+
+_ZNSt6vectorIhSaIhEE14_M_fill_insertEN9__gnu_cxx17__normal_iteratorIPhS1_EEjRKh
+# Func Hash:
+364068740798233219
+# Num Counters:
+21
+# Counter Values:
+34719
+0
+30
+27
+0
+0
+0
+0
+34689
+3
+30
+0
+0
+34689
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+9
+0
+0
+0
+17
+1:21120
+4:4425
+9:2079
+5:1749
+3:1089
+2:1083
+6:738
+7:615
+8:555
+17:543
+129:333
+16:120
+65:117
+33:105
+64:9
+32:6
+128:3
+0
+0
+6
+129:9
+16:6
+17:6
+4:3
+9:3
+33:3
+3
+513:21
+129:3
+257:3
+0
+
+_ZNSt6vectorIhSaIhEE14_M_insert_rvalEN9__gnu_cxx17__normal_iteratorIPKhS1_EEOh
+# Func Hash:
+656349719293565715
+# Num Counters:
+5
+# Counter Values:
+0
+75
+45250296
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+_ZNSt6vectorIhSaIhEE14_M_move_assignEOS1_St17integral_constantIbLb1EE
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+15844
+0
+
+_ZNSt6vectorIhSaIhEE15_M_range_insertISt19istreambuf_iteratorIcSt11char_traitsIcEEEEvN9__gnu_cxx17__normal_iteratorIPhS1_EET_SB_St18input_iterator_tag
+# Func Hash:
+249422128493480900
+# Num Counters:
+12
+# Counter Values:
+45250371
+45250371
+0
+3
+0
+0
+0
+0
+0
+0
+0
+45250371
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+0
+0
+
+_ZNSt6vectorIhSaIhEE17_M_default_appendEj
+# Func Hash:
+953007676631101126
+# Num Counters:
+10
+# Counter Values:
+1264
+1186
+78
+1186
+78
+75
+11
+11
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+10
+513:329
+1:155
+257:113
+17:112
+65:112
+7:109
+9:75
+33:75
+129:75
+3:31
+10
+513:57
+3:3
+9:3
+33:3
+129:3
+1:2
+7:1
+17:1
+65:1
+257:1
+7
+513:5
+2:1
+4:1
+8:1
+32:1
+128:1
+512:1
+
+_ZNSt6vectorIhSaIhEE17_M_realloc_appendIJRKhEEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+3092
+2105
+2105
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+6
+1:984
+2:984
+4:120
+8:13
+16:2
+32:2
+
+_ZNSt6vectorIhSaIhEE17_M_realloc_appendIJcEEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+23
+21
+21
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+11
+513:4
+1:2
+2:2
+4:2
+8:2
+16:2
+32:2
+64:2
+128:1
+256:1
+512:1
+
+_ZNSt6vectorIhSaIhEE17_M_realloc_insertIJhEEEvN9__gnu_cxx17__normal_iteratorIPhS1_EEDpOT_
+# Func Hash:
+599077205538135645
+# Num Counters:
+6
+# Counter Values:
+75
+72
+0
+72
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+11
+513:42
+1:3
+2:3
+4:3
+8:3
+16:3
+32:3
+64:3
+128:3
+256:3
+512:3
+0
+
+_ZNSt6vectorIhSaIhEE19_M_range_initializeIN9__gnu_cxx17__normal_iteratorIPhS1_EEEEvT_S7_St20forward_iterator_tag
+# Func Hash:
+419242268175796363
+# Num Counters:
+5
+# Counter Values:
+3
+3
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:3
+
+_ZNSt6vectorIhSaIhEE19_M_range_initializeISt19istreambuf_iteratorIcSt11char_traitsIcEEEEvT_S7_St18input_iterator_tag
+# Func Hash:
+1029197455902157341
+# Num Counters:
+15
+# Counter Values:
+16489
+16512
+0
+23
+0
+0
+2
+0
+0
+0
+0
+0
+0
+0
+16512
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+0
+0
+
+_ZNSt6vectorIhSaIhEEC2ERKS1_
+# Func Hash:
+419242268097939141
+# Num Counters:
+5
+# Counter Values:
+9
+9
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:9
+
+_ZNSt6vectorIhSaIhEEC2EjRKS0_
+# Func Hash:
+952936701872607818
+# Num Counters:
+5
+# Counter Values:
+90
+90
+90
+90
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:90
+
+_ZNSt6vectorIhSaIhEEC2IN9__gnu_cxx17__normal_iteratorIPhS1_EEvEET_S7_RKS0_
+# Func Hash:
+238984484201432128
+# Num Counters:
+3
+# Counter Values:
+3
+0
+0
+
+_ZNSt6vectorIhSaIhEEC2ISt19istreambuf_iteratorIcSt11char_traitsIcEEvEET_S7_RKS0_
+# Func Hash:
+238984484201432128
+# Num Counters:
+3
+# Counter Values:
+2
+0
+0
+
+_ZNSt6vectorIhSaIhEED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+_ZNSt6vectorIjSaIjEE14_M_fill_assignEjRKj
+# Func Hash:
+647472252932418307
+# Num Counters:
+10
+# Counter Values:
+0
+0
+565248
+12
+0
+0
+92
+0
+0
+92
+
+_ZNSt6vectorIjSaIjEE15_M_range_insertIN9__gnu_cxx17__normal_iteratorIPjS1_EEEEvS6_T_S7_St20forward_iterator_tag
+# Func Hash:
+377604352609696450
+# Num Counters:
+28
+# Counter Values:
+3660
+53
+53
+53
+4
+0
+0
+3603
+53
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+9
+1
+513:4
+1
+32:4
+1
+513:4
+5
+513:3525
+257:50
+129:17
+32:7
+65:4
+1
+513:3603
+1
+513:3603
+0
+1
+513:53
+1
+513:53
+
+_ZNSt6vectorIjSaIjEE15_M_range_insertIPKjEEvN9__gnu_cxx17__normal_iteratorIPjS1_EET_S9_St20forward_iterator_tag
+# Func Hash:
+377604352609696450
+# Num Counters:
+28
+# Counter Values:
+1876139
+0
+47
+42
+0
+0
+0
+1876092
+5
+0
+47
+0
+0
+0
+0
+1876092
+1876092
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+9
+0
+0
+0
+2
+32:1102737
+64:773355
+0
+0
+9
+513:20
+32:5
+65:3
+129:3
+257:3
+64:2
+128:2
+256:2
+512:2
+2
+32:26
+64:21
+0
+
+_ZNSt6vectorIjSaIjEE17_M_default_appendEj
+# Func Hash:
+289098736290875155
+# Num Counters:
+12
+# Counter Values:
+434830099
+2379440
+8293
+8245
+48
+48
+12
+37
+8245
+48
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:12
+
+_ZNSt6vectorIjSaIjEE17_M_realloc_appendIJRKjEEEvDpOT_
+# Func Hash:
+1027614717401153555
+# Num Counters:
+5
+# Counter Values:
+111
+98
+98
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+9
+513:20
+4:13
+8:10
+16:10
+32:10
+64:10
+128:9
+256:9
+512:7
+
+_ZNSt6vectorIjSaIjEEC2EjRKS0_
+# Func Hash:
+694937221278780740
+# Num Counters:
+6
+# Counter Values:
+19070967
+9
+9
+9
+9
+0
+
+_ZNSt6vectorIjSaIjEEC2EjRKjRKS0_
+# Func Hash:
+1096621590106085220
+# Num Counters:
+5
+# Counter Values:
+92160
+12
+12
+12
+0
+
+_ZNSt6vectorIjSaIjEED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+9
+8
+
+_ZNSt6vectorIsSaIsEE17_M_default_appendEj
+# Func Hash:
+289098736290875155
+# Num Counters:
+12
+# Counter Values:
+562
+4656
+568
+562
+6
+6
+3
+3
+562
+6
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:3
+
+_ZNSt6vectorItSaItEE14_M_fill_assignEjRKt
+# Func Hash:
+647472252932418307
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+12
+0
+0
+0
+0
+0
+0
+
+_ZNSt6vectorItSaItEE17_M_default_appendEj
+# Func Hash:
+289098736290875155
+# Num Counters:
+12
+# Counter Values:
+0
+49149
+3
+0
+3
+3
+0
+0
+0
+3
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+_ZNSt6vectorItSaItEEC2EjRKS0_
+# Func Hash:
+694937221278780740
+# Num Counters:
+6
+# Counter Values:
+25165821
+3
+3
+3
+3
+0
+
+_ZNSt6vectorItSaItEEC2EjRKtRKS0_
+# Func Hash:
+1096621590106085220
+# Num Counters:
+5
+# Counter Values:
+3145728
+12
+12
+12
+0
+
+_ZNSt6vectorIySaIyEE17_M_default_appendEj
+# Func Hash:
+289098736290875155
+# Num Counters:
+12
+# Counter Values:
+0
+49149
+3
+0
+3
+3
+0
+0
+0
+3
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_replaceEjjPKcj
+# Func Hash:
+814794177383847151
+# Num Counters:
+12
+# Counter Values:
+0
+224
+224
+224
+0
+224
+80
+144
+0
+0
+224
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+1
+2:144
+1
+9:224
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12_M_constructIPKcEEvT_S8_St20forward_iterator_tag
+# Func Hash:
+978919878616272060
+# Num Counters:
+4
+# Counter Values:
+16623
+4
+17
+16603
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+6
+5:7519
+4:5229
+3:3156
+2:484
+9:211
+17:4
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE12_M_constructIPcEEvT_S7_St20forward_iterator_tag
+# Func Hash:
+978919878616272060
+# Num Counters:
+4
+# Counter Values:
+4322
+0
+0
+4322
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+4
+5:4089
+9:222
+4:9
+3:2
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKc
+# Func Hash:
+784007058953177093
+# Num Counters:
+2
+# Counter Values:
+225
+0
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEj
+# Func Hash:
+42046416637954709
+# Num Counters:
+7
+# Counter Values:
+9658
+9658
+0
+9418
+9418
+0
+9658
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcj
+# Func Hash:
+778228585938630661
+# Num Counters:
+6
+# Counter Values:
+31408
+5
+8460
+224
+31184
+8460
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+12
+9:17599
+17:4083
+6:2473
+7:2031
+8:1824
+4:1360
+5:1124
+3:672
+16:13
+2:3
+33:1
+65:1
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_assignERKS4_
+# Func Hash:
+635500208799408709
+# Num Counters:
+8
+# Counter Values:
+2
+2
+2
+0
+0
+2
+0
+2
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+9:2
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERjj
+# Func Hash:
+567185242593096663
+# Num Counters:
+5
+# Counter Values:
+13525
+13525
+9420
+0
+0
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_mutateEjjPKcj
+# Func Hash:
+978851217804875640
+# Num Counters:
+12
+# Counter Values:
+1
+5
+0
+4
+4
+0
+1
+0
+0
+5
+0
+4
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+3
+1
+2:1
+2
+65:4
+17:1
+0
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC2IS3_EEPKcRKS3_
+# Func Hash:
+784007058953177093
+# Num Counters:
+2
+# Counter Values:
+104
+0
+
+_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEaSEOS4_
+# Func Hash:
+1043763183953125352
+# Num Counters:
+8
+# Counter Values:
+0
+4100
+4100
+0
+0
+0
+0
+4100
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+3
+5:4089
+4:9
+3:2
+
+_ZNSt7__cxx1119basic_istringstreamIcSt11char_traitsIcESaIcEED2Ev
+# Func Hash:
+146835647075900052
+# Num Counters:
+2
+# Counter Values:
+4098
+2
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE10_Auto_nodeD2Ev
+# Func Hash:
+1124680652115249575
+# Num Counters:
+3
+# Counter Values:
+111
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE14_M_insert_nodeEPSt18_Rb_tree_node_baseSJ_PSt13_Rb_tree_nodeISB_E
+# Func Hash:
+431494654108067943
+# Num Counters:
+3
+# Counter Values:
+111
+108
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE17_M_construct_nodeIJRKSt21piecewise_construct_tSt5tupleIJRS7_EESM_IJEEEEEvPSt13_Rb_tree_nodeISB_EDpOT_
+# Func Hash:
+844982796950093491
+# Num Counters:
+4
+# Counter Values:
+111
+0
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE22_M_emplace_hint_uniqueIJRKSt21piecewise_construct_tSt5tupleIJRS7_EESM_IJEEEEESt17_Rb_tree_iteratorISB_ESt23_Rb_tree_const_iteratorISB_EDpOT_
+# Func Hash:
+844982796681176212
+# Num Counters:
+4
+# Counter Values:
+111
+111
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE24_M_get_insert_unique_posERS7_
+# Func Hash:
+135188633085698859
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+3
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorISB_ERS7_
+# Func Hash:
+653247341553442493
+# Num Counters:
+12
+# Counter Values:
+3
+0
+108
+0
+108
+0
+0
+0
+0
+0
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt3Zip5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE8_M_eraseEPSt13_Rb_tree_nodeISB_E
+# Func Hash:
+536873290231689177
+# Num Counters:
+3
+# Counter Values:
+0
+111
+114
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt7Archive5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE10_Auto_nodeD2Ev
+# Func Hash:
+1124680652115249575
+# Num Counters:
+3
+# Counter Values:
+111
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt7Archive5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE14_M_insert_nodeEPSt18_Rb_tree_node_baseSJ_PSt13_Rb_tree_nodeISB_E
+# Func Hash:
+431494654108067943
+# Num Counters:
+3
+# Counter Values:
+111
+108
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt7Archive5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE17_M_construct_nodeIJRKSt21piecewise_construct_tSt5tupleIJRS7_EESM_IJEEEEEvPSt13_Rb_tree_nodeISB_EDpOT_
+# Func Hash:
+844982796950093491
+# Num Counters:
+4
+# Counter Values:
+111
+0
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt7Archive5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE22_M_emplace_hint_uniqueIJRKSt21piecewise_construct_tSt5tupleIJRS7_EESM_IJEEEEESt17_Rb_tree_iteratorISB_ESt23_Rb_tree_const_iteratorISB_EDpOT_
+# Func Hash:
+844982796681176212
+# Num Counters:
+4
+# Counter Values:
+111
+111
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt7Archive5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE24_M_get_insert_unique_posERS7_
+# Func Hash:
+135188633085698859
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+3
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt7Archive5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorISB_ERS7_
+# Func Hash:
+653247341553442493
+# Num Counters:
+12
+# Counter Values:
+3
+0
+108
+0
+108
+0
+0
+0
+0
+0
+0
+0
+
+_ZNSt8_Rb_treeINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESt4pairIKS5_N2rt7Archive5EntryEESt10_Select1stISB_ESt4lessIS5_ESaISB_EE8_M_eraseEPSt13_Rb_tree_nodeISB_E
+# Func Hash:
+536873290231689177
+# Num Counters:
+3
+# Counter Values:
+0
+111
+114
+
+_ZNSt8_Rb_treeISt5arrayIjLj5EESt4pairIKS1_S0_IjLj3EEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE14_M_insert_nodeEPSt18_Rb_tree_node_baseSD_PSt13_Rb_tree_nodeIS5_E
+# Func Hash:
+515675266581279027
+# Num Counters:
+7
+# Counter Values:
+1072
+615
+859
+457
+398
+0
+615
+
+_ZNSt8_Rb_treeISt5arrayIjLj5EESt4pairIKS1_S0_IjLj3EEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE22_M_emplace_hint_uniqueIJRKSt21piecewise_construct_tSt5tupleIJRS3_EESG_IJEEEEESt17_Rb_tree_iteratorIS5_ESt23_Rb_tree_const_iteratorIS5_EDpOT_
+# Func Hash:
+1096621587901161986
+# Num Counters:
+5
+# Counter Values:
+859
+0
+859
+0
+0
+
+_ZNSt8_Rb_treeISt5arrayIjLj5EESt4pairIKS1_S0_IjLj3EEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE24_M_get_insert_unique_posERS3_
+# Func Hash:
+495568735732134376
+# Num Counters:
+14
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+4
+0
+0
+0
+0
+
+_ZNSt8_Rb_treeISt5arrayIjLj5EESt4pairIKS1_S0_IjLj3EEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS5_ERS3_
+# Func Hash:
+93332184618081646
+# Num Counters:
+32
+# Counter Values:
+1797
+956
+0
+0
+25
+11
+1865
+1054
+0
+0
+4
+0
+14
+0
+14
+30
+0
+0
+368
+0
+443
+0
+14
+11
+841
+956
+811
+1054
+0
+0
+0
+0
+
+_ZNSt8_Rb_treeISt5arrayIjLj5EESt4pairIKS1_S0_IjLj3EEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE4findERS3_
+# Func Hash:
+478428815944248097
+# Num Counters:
+14
+# Counter Values:
+3339961
+1839514
+1736921
+1184167
+1183326
+237333
+237315
+1078944
+1839514
+1078944
+1078944
+841
+1183326
+841
+
+_ZNSt8_Rb_treeISt5arrayIjLj5EESt4pairIKS1_S0_IjLj3EEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+859
+956
+
+_ZNSt8_Rb_treeIjSt4pairIKjN2rt4PickEESt10_Select1stIS4_ESt4lessIjESaIS4_EE22_M_emplace_hint_uniqueIJRS1_S3_EEESt17_Rb_tree_iteratorIS4_ESt23_Rb_tree_const_iteratorIS4_EDpOT_
+# Func Hash:
+928018416946611387
+# Num Counters:
+6
+# Counter Values:
+32667
+0
+0
+16556
+0
+16107
+
+_ZNSt8_Rb_treeIjSt4pairIKjN2rt4PickEESt10_Select1stIS4_ESt4lessIjESaIS4_EE24_M_get_insert_unique_posERS1_
+# Func Hash:
+135188633085698859
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+4
+
+_ZNSt8_Rb_treeIjSt4pairIKjN2rt4PickEESt10_Select1stIS4_ESt4lessIjESaIS4_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS4_ERS1_
+# Func Hash:
+653247341553442493
+# Num Counters:
+12
+# Counter Values:
+4
+116
+0
+116
+71
+0
+16036
+0
+0
+16440
+0
+0
+
+_ZNSt8_Rb_treeIjSt4pairIKjN2rt4PickEESt10_Select1stIS4_ESt4lessIjESaIS4_EE8_M_eraseEPSt13_Rb_tree_nodeIS4_E
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+7370
+7380
+
+_ZNSt8_Rb_treeIjSt4pairIKjS0_IPKhjEESt10_Select1stIS5_ESt4lessIjESaIS5_EE22_M_emplace_hint_uniqueIJRKSt21piecewise_construct_tSt5tupleIJRS1_EESG_IJEEEEESt17_Rb_tree_iteratorIS5_ESt23_Rb_tree_const_iteratorIS5_EDpOT_
+# Func Hash:
+928018416946611387
+# Num Counters:
+6
+# Counter Values:
+10144
+0
+0
+5016
+0
+5124
+
+_ZNSt8_Rb_treeIjSt4pairIKjS0_IPKhjEESt10_Select1stIS5_ESt4lessIjESaIS5_EE24_M_get_insert_unique_posERS1_
+# Func Hash:
+135188633085698859
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+4
+
+_ZNSt8_Rb_treeIjSt4pairIKjS0_IPKhjEESt10_Select1stIS5_ESt4lessIjESaIS5_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS5_ERS1_
+# Func Hash:
+653247341553442493
+# Num Counters:
+12
+# Counter Values:
+4
+28
+0
+28
+16
+0
+5108
+0
+0
+4988
+0
+0
+
+_ZNSt8_Rb_treeIjSt4pairIKjS0_IPKhjEESt10_Select1stIS5_ESt4lessIjESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+10144
+10148
+
+_ZNSt8_Rb_treeIjSt4pairIKjbESt10_Select1stIS2_ESt4lessIjESaIS2_EE8_M_eraseEPSt13_Rb_tree_nodeIS2_E
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+0
+4
+
+_ZNSt8_Rb_treeIySt4pairIKySt8functionIFvvEEESt10_Select1stIS5_ESt4lessIyESaIS5_EE12_M_drop_nodeEPSt13_Rb_tree_nodeIS5_E
+# Func Hash:
+491275431513543443
+# Num Counters:
+3
+# Counter Values:
+122871
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+_ZNSt8_Rb_treeIySt4pairIKySt8functionIFvvEEESt10_Select1stIS5_ESt4lessIyESaIS5_EE16_M_emplace_equalIJRS1_S4_EEESt17_Rb_tree_iteratorIS5_EDpOT_
+# Func Hash:
+290495008178602679
+# Num Counters:
+5
+# Counter Values:
+8129
+122874
+122874
+4365
+1438
+
+_ZNSt8_Rb_treeIySt4pairIKySt8functionIFvvEEESt10_Select1stIS5_ESt4lessIyESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+0
+2
+
+_ZNSt8__detail18__to_chars_10_implIjEEvPcjT_
+# Func Hash:
+536873291903664613
+# Num Counters:
+3
+# Counter Values:
+0
+144
+80
+
+_ZNSt8functionIFvvEEaSEOS1_
+# Func Hash:
+1108181533912975161
+# Num Counters:
+4
+# Counter Values:
+1175861
+1175861
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+_ZSt11make_uniqueIN2rt7M2BoardEJNS1_6ImagesEEENSt8__detail9_MakeUniqIT_E15__single_objectEDpOT0_
+# Func Hash:
+784007058953177093
+# Num Counters:
+2
+# Counter Values:
+3
+0
+
+_ZSt16__insertion_sortIN9__gnu_cxx17__normal_iteratorIPdSt6vectorIdSaIdEEEENS0_5__ops15_Iter_less_iterEEvT_S9_T0_
+# Func Hash:
+561929921478276916
+# Num Counters:
+7
+# Counter Values:
+3631
+1341
+191
+112
+112
+108
+108
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+6
+16:59
+33:55
+17:29
+32:22
+65:17
+64:9
+
+_ZSt16__introsort_loopIN9__gnu_cxx17__normal_iteratorIPdSt6vectorIdSaIdEEEEiNS0_5__ops15_Iter_less_iterEEvT_S9_T0_T1_
+# Func Hash:
+414921810957083210
+# Num Counters:
+7
+# Counter Values:
+123417
+135615
+79995
+0
+6207
+6319
+0
+
+_ZSt22__final_insertion_sortIN9__gnu_cxx17__normal_iteratorIPdSt6vectorIdSaIdEEEENS0_5__ops15_Iter_less_iterEEvT_S9_T0_
+# Func Hash:
+567185238812256426
+# Num Counters:
+4
+# Counter Values:
+159374
+59224
+104
+8
+
+_ZSt22__move_median_to_firstIN9__gnu_cxx17__normal_iteratorIPdSt6vectorIdSaIdEEEENS0_5__ops15_Iter_less_iterEEvT_S9_S9_S9_T0_
+# Func Hash:
+974670605652392826
+# Num Counters:
+6
+# Counter Values:
+1444
+1351
+913
+809
+847
+843
+
+_ZSt9__find_ifIN9__gnu_cxx17__normal_iteratorIPySt6vectorIySaIyEEEENS0_5__ops16_Iter_equals_valIKyEEET_SB_SB_T0_St26random_access_iterator_tag
+# Func Hash:
+526279454107109118
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+7922
+7922
+0
+0
+0
+0
+0
+
+_ZStplIcSt11char_traitsIcESaIcEENSt7__cxx1112basic_stringIT_T0_T1_EERKS8_PKS5_
+# Func Hash:
+650973720234188298
+# Num Counters:
+9
+# Counter Values:
+9434
+9434
+9434
+0
+0
+0
+0
+0
+0
+
+_ZStssIcSt11char_traitsIcESaIcEEDTclsr8__detailE21__char_traits_cmp_catIT0_ELi0EEERKNSt7__cxx1112basic_stringIT_S3_T1_EESB_
+# Func Hash:
+906951758949345383
+# Num Counters:
+5
+# Counter Values:
+2262
+2262
+180
+1755
+180
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+9:2262
+
+_ZThn4_N3snd10SoundBoard14ymfm_set_timerEji
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+238813
+
+_ZZN2rt4Menu4drawERNS_8Vr2SceneEENKUlRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEffE_clESA_ff
+# Func Hash:
+1014045255500587981
+# Num Counters:
+14
+# Counter Values:
+19620
+27360
+78660
+19606
+14
+10800
+180
+1980
+0
+180
+178
+2
+0
+12960
+
+_ZZN2rt6Flat2d4lookINS_5VideoEEEvRKT_RNS_7Vr2FlatEENKUliiiiiiiE_clEiiiiiii
+# Func Hash:
+52473328479276548
+# Num Counters:
+19
+# Counter Values:
+9330
+6504
+0
+10
+0
+1418
+1416
+0
+0
+0
+2
+0
+0
+9340
+1418
+1418
+1418
+0
+0
+
+_ZZN5tools10load_nvramERN2rt8GameLoopERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlSA_RT_E_clISt5arrayIhLj128EEEEDaSA_SC_
+# Func Hash:
+140494399349644096
+# Num Counters:
+4
+# Counter Values:
+1
+1
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+128:1
+
+_ZZN5tools10load_nvramERN2rt8GameLoopERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlSA_RT_E_clISt6vectorIhSaIhEEEEDaSA_SC_
+# Func Hash:
+531478469380139719
+# Num Counters:
+6
+# Counter Values:
+1
+1
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:1
+
+_ZZN7daytona10RacingLine4makeIN2rt7M2BoardEEEvRT_ifffRSt6vectorINS_8LineQuadESaIS7_EEENKUlPKfSC_jE_clESC_SC_j
+# Func Hash:
+93478050003375061
+# Num Counters:
+6
+# Counter Values:
+3161490
+1053830
+1053770
+263497
+263421
+16
+
+_ZdaPv
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+11
+
+_ZdlPv
+# Func Hash:
+844982798784807548
+# Num Counters:
+5
+# Counter Values:
+75
+483897
+483897
+446844
+37054
+
+_ZdlPvj
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+483885
+
+_Znaj
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+11
+
+_Znwj
+# Func Hash:
+750865547184145269
+# Num Counters:
+13
+# Counter Values:
+395
+27
+62359
+3
+327736
+119388
+3
+118
+322
+440
+0
+0
+0
+
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoop5probeEvE3$_0E10_M_managerERSt9_Any_dataRKS5_St18_Manager_operation
+# Func Hash:
+1124680649989012514
+# Num Counters:
+4
+# Counter Values:
+1172453
+0
+0
+0
+
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoop5probeEvE3$_0E9_M_invokeERKSt9_Any_data
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+1172453
+
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoopC1ENS1_7M2Board6ImagesEbE3$_0E10_M_managerERSt9_Any_dataRKS7_St18_Manager_operation
+# Func Hash:
+1124680649989012514
+# Num Counters:
+4
+# Counter Values:
+3
+0
+0
+0
+
+arcday/build/arcade_gen/patched/game_loop.cpp;_ZNSt17_Function_handlerIFvvEZN2rt8GameLoopC1ENS1_7M2Board6ImagesEbE3$_0E9_M_invokeERKSt9_Any_data
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+1
+
+arcday/build/arcade_gen/patched/geo.cpp;_ZN2rtL12clip_polygonEPNS_9GeoVertexEiS1_NS_3Geo5planeE
+# Func Hash:
+917515341929812588
+# Num Counters:
+7
+# Counter Values:
+9613766
+1081914
+1071510
+2477561
+2477561
+2477561
+8542256
+
+arcday/build/arcade_gen/patched/multipcm.cpp;_ZN3sndL5aheadEPKNS_8MultiPcmE
+# Func Hash:
+159676629503453500
+# Num Counters:
+9
+# Counter Values:
+0
+2519396
+831586
+9
+3
+6
+1687816
+0
+1687810
+
+arcday/build/arcade_gen/patched/sound_board.cpp;_GLOBAL__sub_I_sound_board.cpp
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard14ymfm_set_timerEjiE3$_0E10_M_managerERSt9_Any_dataRKS5_St18_Manager_operation
+# Func Hash:
+567185240387866651
+# Num Counters:
+6
+# Counter Values:
+119461
+119461
+0
+0
+0
+119461
+
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard14ymfm_set_timerEjiE3$_0E9_M_invokeERKSt9_Any_data
+# Func Hash:
+212526878935420674
+# Num Counters:
+2
+# Counter Values:
+119461
+119461
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE20engine_timer_expiredEj:119461
+
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard4sendEPKhjE3$_0E10_M_managerERSt9_Any_dataRKS7_St18_Manager_operation
+# Func Hash:
+1124680649989012514
+# Num Counters:
+4
+# Counter Values:
+3408
+0
+0
+0
+
+arcday/build/arcade_gen/patched/sound_board.cpp;_ZNSt17_Function_handlerIFvvEZN3snd10SoundBoard4sendEPKhjE3$_0E9_M_invokeERKSt9_Any_data
+# Func Hash:
+798733567771138414
+# Num Counters:
+4
+# Counter Values:
+3303
+3408
+105
+0
+
+arcday/engine/src/i960/isa.cpp;_ZN4i96012_GLOBAL__N_16tablesEv
+# Func Hash:
+1096621590447046778
+# Num Counters:
+5
+# Counter Values:
+4413052
+195
+573
+3
+3
+
+arcday/engine/src/m68k/decode.cpp;_ZN4m68k12_GLOBAL__N_17Decoder2eaEjjjRNS_2EaE
+# Func Hash:
+477345291118404981
+# Num Counters:
+26
+# Counter Values:
+92
+1793
+3829
+106
+1608
+66
+1550
+44
+336
+92
+27
+336
+346
+4
+780
+92
+0
+50
+115
+313
+4
+780
+346
+0
+478
+0
+
+arcday/engine/src/m68k/decode.cpp;_ZN4m68k12_GLOBAL__N_17Decoder4wordEv
+# Func Hash:
+314967299441582885
+# Num Counters:
+4
+# Counter Values:
+2931
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj:2931
+
+arcday/engine/src/runtime/archive.cpp;_ZN2rt12_GLOBAL__N_110ZipArchive4readERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+90
+
+arcday/engine/src/runtime/archive.cpp;_ZN2rt12_GLOBAL__N_110ZipArchiveD0Ev
+# Func Hash:
+844982797141600010
+# Num Counters:
+4
+# Counter Values:
+3
+3
+0
+0
+
+arcday/engine/src/runtime/m2_board.cpp;_ZNSt17_Function_handlerIFvvEZN2rt7M2Board15uart_write_dataEhE3$_0E10_M_managerERSt9_Any_dataRKS5_St18_Manager_operation
+# Func Hash:
+1124680649989012514
+# Num Counters:
+4
+# Counter Values:
+3408
+0
+0
+0
+
+arcday/engine/src/runtime/m2_board.cpp;_ZNSt17_Function_handlerIFvvEZN2rt7M2Board15uart_write_dataEhE3$_0E9_M_invokeERKSt9_Any_data
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3408
+
+arcday/engine/src/runtime/rom_import.cpp;_ZN2rt12_GLOBAL__N_18this_setEv
+# Func Hash:
+39711226916799474
+# Num Counters:
+13
+# Counter Values:
+6
+3
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+arcday/engine/src/runtime/zip.cpp;_ZN2rt12_GLOBAL__N_14Bits3getEi
+# Func Hash:
+798733567223381365
+# Num Counters:
+4
+# Counter Values:
+44191761
+307407447
+0
+0
+
+arcday/engine/src/runtime/zip.cpp;_ZN2rt12_GLOBAL__N_17Huffman5buildEPKhi
+# Func Hash:
+694937219429774915
+# Num Counters:
+5
+# Counter Values:
+750450
+103410
+750450
+692241
+6894
+
+arcday/engine/src/runtime/zip.cpp;_ZNK2rt12_GLOBAL__N_17Huffman6decodeERNS0_4BitsE
+# Func Hash:
+974670606118570813
+# Num Counters:
+6
+# Counter Values:
+246771669
+45173589
+246771669
+45173589
+0
+0
+
+arcday/live.cpp;_GLOBAL__sub_I_live.cpp
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+0
+
+arcday/live.cpp;_ZL7on_coreii
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+6
+6
+
+arcday/live.cpp;_ZNSt17_Function_handlerIFvvEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS3_St18_Manager_operation
+# Func Hash:
+567185240387866651
+# Num Counters:
+6
+# Counter Values:
+3
+3
+0
+0
+0
+3
+
+arcday/live.cpp;_ZNSt17_Function_handlerIFvvEZ4mainE3$_0E9_M_invokeERKSt9_Any_data
+# Func Hash:
+948827211969047846
+# Num Counters:
+8
+# Counter Values:
+0
+3
+0
+0
+0
+0
+0
+0
+
+arcday/live.cpp;_ZNSt6thread11_State_implINS_8_InvokerISt5tupleIJZ4mainE3$_3EEEEE6_M_runEv
+# Func Hash:
+640627292717106026
+# Num Counters:
+55
+# Counter Values:
+1468
+12750
+241
+1468
+9393
+1468
+7922
+7922
+7919
+0
+0
+0
+0
+7925
+94
+241
+7922
+7919
+0
+7925
+92
+0
+0
+7922
+7918
+0
+1035
+1402
+88
+1035
+88
+1035
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+0
+
+arcday/live.cpp;_ZNSt6thread11_State_implINS_8_InvokerISt5tupleIJZ4mainE3$_3EEEEED0Ev
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+arcday/live.cpp;_ZNSt6thread11_State_implINS_8_InvokerISt5tupleIJZ4mainE3$_4EEEEE6_M_runEv
+# Func Hash:
+591567704119456173
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+3
+0
+0
+
+arcday/live.cpp;_ZNSt6thread11_State_implINS_8_InvokerISt5tupleIJZ4mainE3$_4EEEEED0Ev
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+arcday/live.cpp;_ZZ4mainEN4StopD2Ev
+# Func Hash:
+1040022893249741419
+# Num Counters:
+6
+# Counter Values:
+3
+3
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+2
+1
+arcday/live.cpp;_ZNSt17_Function_handlerIFvvEZ4mainE3$_0E9_M_invokeERKSt9_Any_data:3
+1
+arcday/live.cpp;_ZNSt17_Function_handlerIFvvEZ4mainE3$_0E10_M_managerERSt9_Any_dataRKS3_St18_Manager_operation:3
+
+arcday/live.cpp;_ZZ4mainENK3$_1clERSt11unique_lockISt5mutexE
+# Func Hash:
+1042354055080132654
+# Num Counters:
+17
+# Counter Values:
+7922
+7922
+7922
+0
+0
+0
+7922
+7922
+984
+0
+0
+0
+0
+0
+0
+0
+0
+
+arcday/live.cpp;_ZZ4mainENK3$_6clEi
+# Func Hash:
+1036839335977394840
+# Num Counters:
+36
+# Counter Values:
+2
+10
+10
+2560
+7927
+7927
+1813
+2939
+10
+10
+5
+5
+10
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2939
+0
+0
+0
+0
+640
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+0
+0
+
+dev_fence_read
+# Func Hash:
+1124680653747245318
+# Num Counters:
+3
+# Counter Values:
+0
+0
+3
+
+dev_fence_wait
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+7922
+
+dev_input_keys
+# Func Hash:
+824185423933412127
+# Num Counters:
+14
+# Counter Values:
+0
+0
+7922
+0
+7922
+0
+7922
+7922
+7919
+3
+0
+0
+3
+0
+
+dev_open
+# Func Hash:
+684995035217014199
+# Num Counters:
+70
+# Counter Values:
+0
+0
+0
+11355
+3
+10434
+506
+9
+3
+0
+3
+338
+0
+338
+0
+0
+0
+3
+3
+3
+0
+0
+3
+0
+3
+0
+0
+0
+0
+3
+3
+0
+3
+0
+3
+0
+0
+0
+0
+3
+0
+0
+0
+0
+0
+3
+0
+0
+0
+0
+3
+3
+3
+3
+3
+3
+3
+0
+0
+0
+0
+3
+0
+0
+0
+0
+3
+165
+165
+0
+
+dev_ptr
+# Func Hash:
+1063705159172739859
+# Num Counters:
+3
+# Counter Values:
+80840
+0
+0
+
+dev_submit
+# Func Hash:
+1096621591399718756
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+7922
+
+dev_vr2_level
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+dev_write
+# Func Hash:
+238984484622511769
+# Num Counters:
+3
+# Counter Values:
+0
+278822
+278822
+
+game/port/arm/sdl_shim.c;snd_steer
+# Func Hash:
+732465146558990413
+# Num Counters:
+17
+# Counter Values:
+527
+527
+527
+0
+527
+0
+0
+0
+527
+484
+0
+0
+0
+0
+3
+0
+453
+
+game/port/arm/sdl_shim.c;snd_write
+# Func Hash:
+287486628134118064
+# Num Counters:
+7
+# Counter Values:
+7925
+0
+0
+7925
+7925
+0
+7925
+
+game/port/runtime/pnd_dev.c;beat_check
+# Func Hash:
+920116922536382432
+# Num Counters:
+16
+# Counter Values:
+7922
+7922
+7922
+7922
+0
+3
+0
+137
+7782
+0
+0
+0
+0
+0
+0
+0
+
+game/port/runtime/pnd_dev.c;bin_choose
+# Func Hash:
+290495010009076728
+# Num Counters:
+5
+# Counter Values:
+0
+3
+0
+0
+0
+
+game/port/runtime/pnd_dev.c;pin_to_core
+# Func Hash:
+238984482812021090
+# Num Counters:
+3
+# Counter Values:
+3
+3
+3
+
+game/port/runtime/pnd_dev.c;read_text
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+6
+6
+
+game/port/runtime/pnd_dev.c;ring_wait
+# Func Hash:
+181107445415617721
+# Num Counters:
+15
+# Counter Values:
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+
+game/port/runtime/pnd_dev.c;store_data
+# Func Hash:
+448268670893334979
+# Num Counters:
+11
+# Counter Values:
+0
+278822
+278822
+278822
+278822
+0
+0
+0
+0
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+4
+128:254809
+513:16088
+64:7922
+33:3
+
+game/port/runtime/pnd_dev.c;submit_words
+# Func Hash:
+560486704236620332
+# Num Counters:
+16
+# Counter Values:
+0
+0
+31688
+0
+0
+0
+0
+7922
+0
+7922
+7922
+7922
+7922
+7922
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+0
+1
+33:7922
+
+game/port/runtime/pnd_dev.c;word_wait
+# Func Hash:
+656343449463161462
+# Num Counters:
+32
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+game/port/runtime/pnd_dev.c;write_text
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+6
+6
+
+i9_call
+# Func Hash:
+679210743074613351
+# Num Counters:
+4
+# Counter Values:
+514407
+0
+511970
+514407
+
+i9_ev
+# Func Hash:
+966527945792030376
+# Num Counters:
+16
+# Counter Values:
+4333
+681898
+676827
+0
+681898
+681898
+7922
+1188214
+1188214
+1183143
+1180292
+510738
+0
+4333
+1180278
+1188214
+
+i9_ldm
+# Func Hash:
+160703747064768599
+# Num Counters:
+8
+# Counter Values:
+15556
+11666
+11666
+11666
+3890
+0
+3890
+3890
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN2rt7M2Board5flagsEj:11666
+
+i9_link
+# Func Hash:
+238984482812021090
+# Num Counters:
+3
+# Counter Values:
+3662
+3662
+1228
+
+i9_miss
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+1224
+
+i9_op
+# Func Hash:
+936461166548472737
+# Num Counters:
+78
+# Counter Values:
+0
+0
+2005660
+978933
+0
+2141431
+2
+0
+0
+176
+0
+3
+49608
+39482
+0
+736480
+1
+69219
+0
+3
+49608
+1
+1
+39482
+69219
+0
+1
+0
+0
+0
+0
+83962
+88
+2
+1
+0
+1
+0
+1
+0
+736480
+0
+0
+1162498
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+88
+0
+0
+2134296
+2141431
+# Num Value Kinds:
+2
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+5
+1
+_ZN2rt7M2Board10read_dwordEj:1
+0
+0
+0
+0
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+0
+0
+
+i9_rd1
+# Func Hash:
+691211005645216404
+# Num Counters:
+4
+# Counter Values:
+217294
+0
+217231
+217294
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN2rt7M2Board9read_byteEj:217294
+
+i9_rd2
+# Func Hash:
+109769661357415060
+# Num Counters:
+4
+# Counter Values:
+11067
+0
+11041
+11067
+
+i9_rd4
+# Func Hash:
+679210743074613351
+# Num Counters:
+4
+# Counter Values:
+7931673
+0
+7907444
+7931673
+
+i9_ret
+# Func Hash:
+679210743074613351
+# Num Counters:
+4
+# Counter Values:
+526866
+0
+519788
+526866
+
+i9_stm
+# Func Hash:
+160703747064768599
+# Num Counters:
+8
+# Counter Values:
+42800
+32100
+32100
+32100
+10700
+0
+10700
+10700
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN2rt7M2Board5flagsEj:32100
+
+i9_wr1
+# Func Hash:
+107906898142390375
+# Num Counters:
+4
+# Counter Values:
+21915
+0
+21905
+21915
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN2rt7M2Board10write_byteEjh:21915
+
+i9_wr2
+# Func Hash:
+679210743074613351
+# Num Counters:
+4
+# Counter Values:
+3353471
+0
+3352617
+3353471
+
+i9_wr4
+# Func Hash:
+679210743074613351
+# Num Counters:
+4
+# Counter Values:
+31294008
+0
+31167509
+31294008
+
+main
+# Func Hash:
+1053264117363934602
+# Num Counters:
+601
+# Counter Values:
+0
+0
+0
+0
+0
+0
+7922
+153
+24573
+33
+33
+9
+9
+33
+33
+33
+21
+3
+5418
+0
+0
+27
+0
+0
+0
+0
+0
+1783
+0
+7922
+1783
+0
+306
+0
+0
+33
+0
+0
+944
+0
+0
+3
+0
+0
+0
+0
+7922
+0
+0
+0
+0
+0
+0
+1605
+0
+0
+0
+0
+3
+3
+3
+3
+3
+3
+3
+3
+3
+0
+0
+0
+7023
+0
+0
+0
+0
+0
+0
+0
+5571
+0
+0
+0
+0
+0
+7922
+0
+5483
+0
+768
+4
+5418
+112
+9
+24
+118
+128
+0
+7922
+7922
+0
+0
+5949329
+50
+0
+0
+0
+0
+0
+0
+0
+0
+0
+7922
+7921
+6487
+7922
+7922
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+116
+0
+0
+0
+0
+0
+0
+0
+6487
+0
+0
+7922
+0
+1
+0
+0
+0
+7922
+0
+3
+0
+0
+0
+0
+7922
+7922
+7922
+7922
+7922
+3
+3
+0
+0
+0
+0
+0
+7922
+5703
+5703
+0
+5647
+0
+0
+0
+7889
+7889
+0
+7889
+7889
+7889
+7889
+7889
+0
+0
+0
+0
+3
+7247
+7247
+1611
+6311
+1611
+6311
+7922
+3
+3
+33
+33
+33
+7922
+7922
+33
+33
+33
+33
+33
+14
+0
+0
+0
+0
+0
+0
+3
+0
+0
+0
+0
+0
+0
+3
+3
+0
+3
+3
+3
+0
+3
+3
+3660
+6138
+7922
+0
+0
+0
+3
+3
+0
+0
+2
+0
+3
+3
+3
+3
+3
+3
+3
+3
+1
+3
+3
+3
+3
+3660
+3660
+3660
+0
+0
+0
+0
+3
+0
+1784
+477
+0
+7922
+0
+0
+3
+0
+1
+0
+0
+3658
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+0
+0
+1
+0
+7922
+0
+1
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+0
+3
+0
+3
+0
+3
+0
+3
+0
+3
+0
+3
+0
+3
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2
+0
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2
+0
+0
+2
+0
+0
+0
+0
+0
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+3
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+3
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+3
+3
+3
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+3
+3
+0
+0
+0
+0
+0
+0
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+0
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+192
+0
+1
+0
+506
+7922
+0
+0
+7922
+0
+0
+0
+0
+3
+7320
+7320
+5949329
+5361371
+0
+0
+0
+0
+# Num Value Kinds:
+2
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+15
+0
+0
+0
+0
+0
+0
+1
+_ZN2rt7M2Board9read_byteEj:7922
+1
+_ZN2rt7M2Board9read_byteEj:3
+0
+0
+0
+1
+_ZN2rt7M2Board9read_byteEj:6311
+1
+_ZN2rt7M2Board9read_byteEj:3660
+1
+_ZN2rt7M2Board9read_byteEj:14
+0
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+20
+1
+513:3
+1
+513:3
+1
+513:3
+1
+513:3
+1
+513:3
+1
+513:3
+1
+513:3
+1
+513:3
+1
+513:3
+1
+3:3
+1
+9:3
+0
+0
+0
+0
+0
+0
+0
+0
+1
+1:3
+
+model2/i960_jit.cpp;_GLOBAL__sub_I_i960_jit.cpp
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_12RIEiiiij
+# Func Hash:
+757987886657438319
+# Num Counters:
+10
+# Counter Values:
+267572
+267572
+170841
+170841
+170841
+170841
+96731
+0
+170841
+170841
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_12atEj
+# Func Hash:
+62306916776817461
+# Num Counters:
+5
+# Counter Values:
+2241785
+2241785
+2241785
+25918
+25918
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_12goEj
+# Func Hash:
+391331303042271292
+# Num Counters:
+6
+# Counter Values:
+0
+1719968
+0
+0
+0
+4540
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_13getEj
+# Func Hash:
+782819859291088607
+# Num Counters:
+436
+# Counter Values:
+5232
+13620
+463
+1
+3926
+384
+371
+273
+305
+333
+599
+231
+44
+246
+99
+111
+626
+44
+44
+2248
+1053
+57
+1653
+315
+1095
+144
+225
+690
+564
+800
+1399
+2199
+1254
+0
+15
+0
+629
+672
+0
+0
+1
+0
+239
+391
+630
+0
+176
+12
+10
+33
+795
+2
+1120
+8922
+1132
+75
+11015
+1714
+2223
+1160
+659
+1115
+125
+795
+119
+431
+417
+3383
+1774
+672
+0
+0
+0
+0
+6
+12
+745
+2
+455
+841
+0
+5535
+463
+830
+262
+344
+224
+87
+215
+40
+84
+56
+0
+5527
+63785
+841
+990
+63741
+3926
+3926
+23
+4
+0
+15
+0
+0
+0
+4981
+6
+0
+0
+0
+0
+0
+63741
+44
+44
+63741
+44
+5
+12955
+308
+5
+308
+6612
+6612
+1653
+1653
+1053
+1653
+1653
+1053
+57
+57
+15
+0
+0
+0
+4279
+311
+4983
+871
+105
+1360
+8567
+12955
+5881
+1960
+1960
+0
+0
+4540
+79
+5106
+110
+18862
+44879
+8567
+2256
+898
+108
+27
+53
+27
+53
+0
+0
+990
+2710
+463
+1744
+48
+48
+22
+48
+22
+48
+22
+4540
+4540
+34577
+18862
+2
+2
+1248
+0
+3024
+1805
+296
+665
+48
+48
+0
+3926
+28539
+0
+0
+0
+0
+3926
+3926
+3926
+3296
+86
+608
+608
+97
+225
+665
+0
+0
+2248
+1960
+1053
+1653
+1653
+57
+57
+1653
+1653
+1053
+57
+57
+1653
+1653
+1053
+1653
+57
+1653
+49
+52
+1960
+672
+672
+1960
+0
+27
+841
+1119
+841
+1119
+1119
+1132
+1120
+8922
+795
+1714
+11015
+10
+33
+75
+12
+2
+176
+53
+0
+27
+27
+53
+0
+0
+0
+27
+53
+27
+0
+848
+920
+0
+672
+848
+920
+848
+202
+0
+0
+0
+0
+0
+53
+0
+745
+1008
+27
+1
+1752
+27
+1
+455
+0
+841
+5535
+503
+5535
+503
+27
+503
+87
+262
+344
+830
+40
+84
+224
+0
+215
+12
+103
+56
+146
+103
+12
+0
+202
+15
+103
+68
+12
+0
+202
+0
+6
+0
+0
+0
+0
+0
+103
+1752
+841
+4
+23
+8
+19
+8
+19
+4058
+0
+1477
+503
+0
+0
+0
+15
+4981
+1516
+0
+68
+0
+0
+6
+0
+0
+0
+0
+0
+0
+4981
+1516
+68
+6
+0
+6
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1516
+0
+0
+0
+0
+0
+0
+0
+0
+0
+15
+8
+0
+15
+0
+0
+1448
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+51
+136
+4
+0
+608
+30
+24
+79
+154
+1827
+721
+0
+986
+0
+0
+2112
+8
+0
+0
+226
+315
+1
+395
+0
+15
+0
+1
+1
+417
+683
+118
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_14addiEiij
+# Func Hash:
+556960141426222260
+# Num Counters:
+13
+# Counter Values:
+102910
+90216
+88257
+30789
+30752
+28830
+12694
+3
+0
+37
+1922
+90216
+30752
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_14moviEij
+# Func Hash:
+259212325291176844
+# Num Counters:
+12
+# Counter Values:
+332445
+319744
+300050
+314087
+314017
+294393
+12701
+70
+19624
+12216
+319744
+314017
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece2opEj
+# Func Hash:
+146835646621254984
+# Num Counters:
+2
+# Counter Values:
+1852
+463
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece3aluEiRKN4i9604InsnE
+# Func Hash:
+536873293986372656
+# Num Counters:
+3
+# Counter Values:
+796
+2914
+3421
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece3bitERKN4i9604InsnE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+181
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece3useEi
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+69429
+19910
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece4holdEv
+# Func Hash:
+159676627774656495
+# Num Counters:
+8
+# Counter Values:
+40047
+5733
+568
+3518
+0
+0
+0
+1595
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece4loadERKN4i9604InsnEi
+# Func Hash:
+396664721226120034
+# Num Counters:
+16
+# Counter Values:
+2952
+2860
+2931
+0
+21
+550
+905
+7112
+2256
+1810
+582
+215
+253
+2860
+112
+683
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece4lookEib
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+13263
+13145
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece4manyERKN4i9604InsnEib
+# Func Hash:
+1011178365261157948
+# Num Counters:
+16
+# Counter Values:
+190
+118
+734
+419
+734
+419
+760
+472
+176
+18
+45
+308
+22
+406
+0
+176
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece4slotEi
+# Func Hash:
+1011877329793121991
+# Num Counters:
+8
+# Counter Values:
+240562
+68758
+240562
+106420
+37662
+10614
+53053
+0
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece5bitopEiRKN4i9604InsnE
+# Func Hash:
+536873293986372656
+# Num Counters:
+3
+# Counter Values:
+8
+633
+60
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece5flushEv
+# Func Hash:
+37730075492583847
+# Num Counters:
+4
+# Counter Values:
+43556
+15508
+10889
+0
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece5leaveEj
+# Func Hash:
+1063705162462123496
+# Num Counters:
+3
+# Counter Values:
+2807
+2807
+966
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece5storeERKN4i9604InsnEi
+# Func Hash:
+734729901968158656
+# Num Counters:
+12
+# Counter Values:
+12955
+1618
+1513
+1618
+0
+0
+673
+840
+1513
+469
+785
+10342
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece6branchEijbi
+# Func Hash:
+942389667449461396
+# Num Counters:
+3
+# Counter Values:
+0
+5886
+5
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece7addressERKN4i9604InsnE
+# Func Hash:
+95820320116773008
+# Num Counters:
+15
+# Counter Values:
+285
+285
+0
+0
+1217
+248
+737
+13475
+7303
+187
+1217
+0
+0
+0
+0
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece7cc_deadEj
+# Func Hash:
+95820316602463851
+# Num Counters:
+15
+# Counter Values:
+8592
+31042
+23248
+9706
+21336
+8592
+18100
+9706
+3236
+23248
+8592
+14780
+9013
+589
+8390
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece7compareEbiiib
+# Func Hash:
+607699200388602928
+# Num Counters:
+4
+# Counter Values:
+2627
+2261
+4493
+2935
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15Piece7testbitERKN4i9604InsnEi
+# Func Hash:
+567185238961620313
+# Num Counters:
+4
+# Counter Values:
+724
+121
+211
+4
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15thunkIFPjjEEES1_PT_i
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+9
+3
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15thunkIFjjEEEPjPT_i
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+9
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15thunkIFvjjEEEPjPT_i
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+12
+
+model2/i960_jit.cpp;_ZN12_GLOBAL__N_15thunkIFvjjjEEEPjPT_i
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+6
+
+model2/i960_jit.cpp;_ZNSt6vectorIN12_GLOBAL__N_15Piece4LateESaIS2_EE9push_backEOS2_
+# Func Hash:
+763221909494855178
+# Num Counters:
+7
+# Counter Values:
+18875
+11097
+8073
+8073
+0
+3024
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+5
+33:2554
+65:2092
+129:1572
+257:1041
+513:814
+
+model2/parts.cpp;_ZN2rt5stateL3allERNS0_5PartsERNS_8GameLoopEPvj
+# Func Hash:
+373823548567552764
+# Num Counters:
+145
+# Counter Values:
+24
+24
+40
+48
+0
+24
+22
+20
+24
+0
+48
+4
+0
+2
+0
+0
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+4
+4
+4
+4
+4
+4
+2
+4
+2
+2
+2
+0
+0
+4
+0
+2
+0
+2
+2
+0
+2
+2
+2
+2
+4
+4
+0
+4
+4
+0
+0
+2
+2
+0
+0
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+14
+14
+0
+14
+14
+0
+0
+16
+16
+0
+32
+32
+0
+0
+0
+0
+# Num Value Kinds:
+2
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+10
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+5
+0
+0
+0
+0
+0
+
+model2/parts.cpp;_ZN2rt5stateL3pcmERNS0_5PartsERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERN3snd8MultiPcmE
+# Func Hash:
+200590384184855386
+# Num Counters:
+204
+# Counter Values:
+224
+0
+0
+0
+0
+0
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+224
+0
+112
+0
+224
+224
+224
+224
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+224
+144
+0
+8
+8
+8
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+112
+112
+0
+0
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+2
+1
+9:224
+1
+9:224
+
+model2/parts.cpp;_ZN2rt5stateL4fifoERNS0_5PartsEPKcRNS_8WordFifoE
+# Func Hash:
+878603424377100208
+# Num Counters:
+18
+# Counter Values:
+26
+42
+0
+0
+0
+8
+0
+4
+4
+0
+4
+0
+0
+0
+0
+22
+22
+0
+
+model2/parts.cpp;_ZN2rt5stateL4lookERNS_8GameLoopERKSt6vectorIhSaIhEEPvjb
+# Func Hash:
+450431950476197812
+# Num Counters:
+39
+# Counter Values:
+112
+140
+2096019
+12
+12
+12
+2
+2
+0
+2
+2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+82
+82
+0
+
+model2/parts.cpp;_ZN2rt5stateL5boardERNS_8GameLoopE
+# Func Hash:
+1124680650655923454
+# Num Counters:
+3
+# Counter Values:
+65536
+0
+2
+
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL5soundERNS2_5PartsERN3snd10SoundBoardEE3$_1E10_M_managerERSt9_Any_dataRKSA_St18_Manager_operation
+# Func Hash:
+567185240387866651
+# Num Counters:
+6
+# Counter Values:
+2
+2
+0
+0
+0
+2
+
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL5soundERNS2_5PartsERN3snd10SoundBoardEE3$_1E9_M_invokeERKSt9_Any_data
+# Func Hash:
+212526878935420674
+# Num Counters:
+2
+# Counter Values:
+2
+2
+# Num Value Kinds:
+1
+# ValueKind = IPVK_IndirectCallTarget:
+0
+# NumValueSites:
+1
+1
+_ZN4ymfm14fm_engine_baseINS_18opn_registers_baseILb1EEEE20engine_timer_expiredEj:2
+
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL7waitingERNS2_5PartsERNS1_8GameLoopEE3$_1E10_M_managerERSt9_Any_dataRKS9_St18_Manager_operation
+# Func Hash:
+1124680649989012514
+# Num Counters:
+4
+# Counter Values:
+2
+0
+0
+0
+
+model2/parts.cpp;_ZNSt17_Function_handlerIFvvEZN2rt5stateL7waitingERNS2_5PartsERNS1_8GameLoopEE3$_1E9_M_invokeERKSt9_Any_data
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+2
+
+model2/raster_vr2.cpp;_GLOBAL__sub_I_raster_vr2.cpp
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+model2/raster_vr2.cpp;_ZN2rtL3fitERKNS_5CurveES2_PdS3_
+# Func Hash:
+180680613225671885
+# Num Counters:
+14
+# Counter Values:
+1568016
+1568016
+98001
+522672
+95728
+16620
+32667
+11277
+11277
+7
+7
+16620
+16429
+1519757
+
+model2/raster_vr2.cpp;_ZN2rtL7pick_ofEjRKNS_5CurveE
+# Func Hash:
+1128673560528057733
+# Num Counters:
+44
+# Counter Values:
+65334
+65334
+46457968
+46457968
+9984
+1568016
+2903623
+624
+2805778
+418735
+4207808
+98001
+1698684
+98001
+208
+262988
+0
+153
+32667
+32663
+1
+0
+0
+3
+0
+3
+0
+0
+0
+3
+3
+3
+0
+0
+4152862
+323128
+323128
+690769
+690769
+418735
+409835
+45808054
+106710
+106710
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+0
+
+model2/raster_vr2.cpp;_ZNSt6vectorIZN2rt9vr2_sceneERNS0_8Vr2SceneESt4spanIKNS0_7GeoPolyELj4294967295EEiRKNS0_8VideoMemEiiPKhE2PCSaISC_EED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+model2/raster_vr2.cpp;_ZNSt6vectorIZN2rt9vr2_sceneERNS0_8Vr2SceneESt4spanIKNS0_7GeoPolyELj4294967295EEiRKNS0_8VideoMemEiiPKhE3HitSaISC_EED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+model2/raster_vr2.cpp;_ZNSt6vectorIZN2rt9vr2_sceneERNS0_8Vr2SceneESt4spanIKNS0_7GeoPolyELj4294967295EEiRKNS0_8VideoMemEiiPKhE3KeySaISC_EED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+model2/raster_vr2.cpp;_ZNSt6vectorIZN2rtL7pick_ofEjRKNS0_5CurveEE4SumsSaIS4_EED2Ev
+# Func Hash:
+784007056844089447
+# Num Counters:
+2
+# Counter Values:
+3
+3
+
+model2/raster_vr2.cpp;_ZSt12__move_mergeIN9__gnu_cxx17__normal_iteratorIPSt4pairIjjESt6vectorIS3_SaIS3_EEEES4_NS0_5__ops15_Iter_comp_iterIZN2rtL11vr2_textureERNSB_8Vr2SceneERKNSB_8VideoMemEPKtbE3$_0EEET0_T_SM_SM_SM_SL_T1_
+# Func Hash:
+187771964894576066
+# Num Counters:
+6
+# Counter Values:
+309568
+1028407
+1077271
+2505394
+121136
+95675
+
+model2/raster_vr2.cpp;_ZSt12__move_mergeIPSt4pairIjjEN9__gnu_cxx17__normal_iteratorIS2_St6vectorIS1_SaIS1_EEEENS3_5__ops15_Iter_comp_iterIZN2rtL11vr2_textureERNSB_8Vr2SceneERKNSB_8VideoMemEPKtbE3$_0EEET0_T_SM_SM_SM_SL_T1_
+# Func Hash:
+187771964894576066
+# Num Counters:
+6
+# Counter Values:
+913806
+823624
+986660
+2196550
+64172
+3199674
+
+model2/raster_vr2.cpp;_ZSt13__adjust_heapIN9__gnu_cxx17__normal_iteratorIPZN2rt9vr2_sceneERNS2_8Vr2SceneESt4spanIKNS2_7GeoPolyELj4294967295EEiRKNS2_8VideoMemEiiPKhE3KeySt6vectorISE_SaISE_EEEEiSE_NS0_5__ops15_Iter_comp_iterIZNS2_9vr2_sceneES4_S8_iSB_iiSD_E3$_0EEEvT_T0_SP_T1_T2_
+# Func Hash:
+804816983089719033
+# Num Counters:
+11
+# Counter Values:
+0
+290784
+927
+0
+1410980
+561
+570394
+409656
+206899
+28908
+891218
+
+model2/raster_vr2.cpp;_ZSt16__insertion_sortIN9__gnu_cxx17__normal_iteratorIPSt4pairIjjESt6vectorIS3_SaIS3_EEEENS0_5__ops15_Iter_comp_iterIZN2rtL11vr2_textureERNSB_8Vr2SceneERKNSB_8VideoMemEPKtbE3$_0EEEvT_SL_T0_
+# Func Hash:
+135188633996671434
+# Num Counters:
+6
+# Counter Values:
+187198
+309558
+65218
+974040
+178934
+178396
+
+model2/raster_vr2.cpp;_ZSt16__insertion_sortIN9__gnu_cxx17__normal_iteratorIPZN2rt9vr2_sceneERNS2_8Vr2SceneESt4spanIKNS2_7GeoPolyELj4294967295EEiRKNS2_8VideoMemEiiPKhE3KeySt6vectorISE_SaISE_EEEENS0_5__ops15_Iter_comp_iterIZNS2_9vr2_sceneES4_S8_iSB_iiSD_E3$_0EEEvT_SO_T0_
+# Func Hash:
+241529133431918414
+# Num Counters:
+11
+# Counter Values:
+948
+271244
+41628
+89117
+14179
+95585
+9385
+7491
+7491
+7073
+7073
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+4
+33:6336
+65:3551
+17:3548
+129:744
+
+model2/raster_vr2.cpp;_ZSt16__introsort_loopIN9__gnu_cxx17__normal_iteratorIPZN2rt9vr2_sceneERNS2_8Vr2SceneESt4spanIKNS2_7GeoPolyELj4294967295EEiRKNS2_8VideoMemEiiPKhE3KeySt6vectorISE_SaISE_EEEEiNS0_5__ops15_Iter_comp_iterIZNS2_9vr2_sceneES4_S8_iSB_iiSD_E3$_0EEEvT_SO_T0_T1_
+# Func Hash:
+186073772250774330
+# Num Counters:
+32
+# Counter Values:
+1581
+6583
+133982
+45295909
+41177352
+4450972
+4644660
+16190978
+272667
+0
+0
+0
+981097
+266362
+268884
+0
+127139
+490385
+481767
+174019
+122505
+138244
+138881
+71889
+63767
+241562
+257986
+1116386
+54788
+19139
+3007
+3007
+
+model2/raster_vr2.cpp;_ZSt16__merge_adaptiveIN9__gnu_cxx17__normal_iteratorIPSt4pairIjjESt6vectorIS3_SaIS3_EEEEiS4_NS0_5__ops15_Iter_comp_iterIZN2rtL11vr2_textureERNSB_8Vr2SceneERKNSB_8VideoMemEPKtbE3$_0EEEvT_SL_SL_T0_SM_T1_T2_
+# Func Hash:
+446858649596329964
+# Num Counters:
+15
+# Counter Values:
+0
+608558
+1221
+0
+438638
+607337
+0
+0
+0
+2909
+538
+610
+0
+0
+0
+
+model2/raster_vr2.cpp;_ZSt22__stable_sort_adaptiveIN9__gnu_cxx17__normal_iteratorIPSt4pairIjjESt6vectorIS3_SaIS3_EEEES4_NS0_5__ops15_Iter_comp_iterIZN2rtL11vr2_textureERNSB_8Vr2SceneERKNSB_8VideoMemEPKtbE3$_0EEEvT_SL_SL_T0_T1_
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3447
+
+model2/raster_vr2.cpp;_ZSt24__merge_sort_with_bufferIN9__gnu_cxx17__normal_iteratorIPSt4pairIjjESt6vectorIS3_SaIS3_EEEES4_NS0_5__ops15_Iter_comp_iterIZN2rtL11vr2_textureERNSB_8Vr2SceneERKNSB_8VideoMemEPKtbE3$_0EEEvT_SL_T0_T1_
+# Func Hash:
+974670606827443461
+# Num Counters:
+5
+# Counter Values:
+110682
+53718
+172040
+10454
+6894
+
+model2/raster_vr2.cpp;_ZZN2rt9vr2_sceneERNS_8Vr2SceneESt4spanIKNS_7GeoPolyELj4294967295EEiRKNS_8VideoMemEiiPKhENK3$_1clERS4_b
+# Func Hash:
+269907069417901779
+# Num Counters:
+81
+# Counter Values:
+122072495
+23519694
+33440642
+33440642
+33440642
+33440642
+37047322
+34754964
+201552
+22817932
+40670122
+12883
+874145
+2374411
+34371530
+16729596
+2373889
+10154693
+34067444
+16720321
+33751303
+1264417
+16720321
+31248664
+36486
+67669
+24617654
+443514
+10469071
+429872
+10464080
+8820967
+0
+8088221
+2375859
+28
+0
+7
+312202
+0
+7
+4
+4
+28
+7
+0
+0
+10464080
+10464080
+10464080
+21888320
+21992567
+21379543
+21982058
+7941579
+7947800
+8058873
+8065084
+5408983
+1162459
+952215
+332864
+10639
+4706
+420185
+10344
+453960
+10129
+166553
+2374411
+2373890
+213919
+13578010
+16430235
+13751903
+16417473
+12939053
+16645815
+13968518
+16631747
+3153876
+# Num Value Kinds:
+1
+# ValueKind = IPVK_MemOPSize:
+1
+# NumValueSites:
+1
+1
+513:4
+
+model2/raster_vr2.cpp;_ZZN2rt9vr2_sceneERNS_8Vr2SceneESt4spanIKNS_7GeoPolyELj4294967295EEiRKNS_8VideoMemEiiPKhENK3$_4clEjRKNS_7Vr2QuadEff
+# Func Hash:
+502407523015087968
+# Num Counters:
+11
+# Counter Values:
+12378
+0
+0
+27311
+2836
+24475
+10989
+12176
+12176
+27311
+27311
+
+model2/raster_vr2.cpp;__cxx_global_array_dtor
+# Func Hash:
+238984482393877634
+# Num Counters:
+3
+# Counter Values:
+0
+9
+3
+
+model2/raster_vr2.cpp;__cxx_global_array_dtor.12
+# Func Hash:
+238984482393877634
+# Num Counters:
+3
+# Counter Values:
+6
+27
+3
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12atERN3snd6Cpu68kEj
+# Func Hash:
+838146171193397404
+# Num Counters:
+183
+# Counter Values:
+50
+207
+0
+6
+0
+18
+0
+3962008
+3
+3798
+0
+55
+20
+17
+17
+257
+17
+18
+0
+134
+9
+6
+14
+0
+1091
+51
+8
+43
+6
+0
+0
+6
+0
+0
+77
+9
+15
+54
+195
+0
+0
+18
+0
+0
+0
+0
+0
+60
+582
+88
+11
+172
+0
+3
+32
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+30
+27
+208
+0
+33
+45
+15
+0
+25
+66
+0
+0
+0
+0
+0
+349
+0
+66
+0
+0
+0
+15
+25
+0
+27
+29
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+101
+940
+0
+0
+0
+0
+0
+43
+0
+6
+0
+0
+0
+0
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+23
+48
+1
+8
+0
+0
+3
+15
+0
+6
+3
+248
+0
+29
+3
+21
+110
+0
+24
+2
+0
+0
+0
+0
+15
+10
+62
+4
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+349
+208
+208
+55
+55
+20
+17
+17
+17
+17
+17
+17
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE15ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+431494656919539458
+# Num Counters:
+3
+# Counter Values:
+1904552
+98
+1904552
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE15ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+431494656919539458
+# Num Counters:
+3
+# Counter Values:
+4164558
+110
+4164558
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE17ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+431494656919539458
+# Num Counters:
+3
+# Counter Values:
+191845
+9
+191845
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE17ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+431494656919539458
+# Num Counters:
+3
+# Counter Values:
+19748
+24
+19748
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE18ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+431494656919539458
+# Num Counters:
+3
+# Counter Values:
+15582
+43
+15582
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE18ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+431494656919539458
+# Num Counters:
+3
+# Counter Values:
+37
+2
+37
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE20ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+12154264
+940
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE20ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+844982797709769915
+# Num Counters:
+4
+# Counter Values:
+101
+0
+1007990
+69065
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE20ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+228301
+50
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE21ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+229510
+51
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE22ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+537130
+55
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE25ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+27445
+32
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE27ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+648867401593082161
+# Num Counters:
+34
+# Counter Values:
+19880864
+2514822
+19880880
+0
+2514826
+0
+54
+1242555
+1242554
+1242554
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2499968
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2499965
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE29ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+16
+8
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE31ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+6365
+6
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE33ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+904898
+43
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE35ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+3786
+3
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE35ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+3786
+3
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE38ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+456192232851926394
+# Num Counters:
+12
+# Counter Values:
+195
+2002254
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE47ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3407
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE48ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3943638
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE52ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+3
+1
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE55ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+1103606759746702803
+# Num Counters:
+25
+# Counter Values:
+1234648
+1234648
+0
+54
+700385
+59
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE56ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+564927
+88
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE57ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+3943641
+360
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE58ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+1151968155762061102
+# Num Counters:
+24
+# Counter Values:
+5792915
+0
+9248382
+359
+486
+3514218
+0
+0
+0
+0
+36868
+0
+5468304
+0
+0
+0
+228892
+59
+41
+0
+0
+16
+41
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE59ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+6468
+8
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE59ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+844982797709769915
+# Num Counters:
+4
+# Counter Values:
+1
+0
+122
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE60ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+64343
+48
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE60ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+844982797709769915
+# Num Counters:
+4
+# Counter Values:
+23
+0
+16140
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE60ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+101258
+63
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE62ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+37973
+44
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE62ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+844982797709769915
+# Num Counters:
+4
+# Counter Values:
+3
+0
+3786
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE63ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+378680
+27
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE63ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+844982797709769915
+# Num Counters:
+4
+# Counter Values:
+3
+0
+0
+118796
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE63ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+255128
+3
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE64ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+1135630
+248
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE64ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+41
+3
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE64ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+24
+6
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE65ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+1200313
+77
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE66ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+4107
+9
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE67ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+98394
+15
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE73ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+784007059655560962
+# Num Counters:
+2
+# Counter Values:
+9124
+18
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE78ELj4EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+753202735873686070
+# Num Counters:
+7
+# Counter Values:
+0
+15
+17623
+0
+17623
+0
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE80ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+391331304120678966
+# Num Counters:
+6
+# Counter Values:
+0
+10
+1301
+0
+1301
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE80ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+650973719118215492
+# Num Counters:
+8
+# Counter Values:
+15
+818
+0
+0
+818
+0
+818
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE81ELj1EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+391331304120678966
+# Num Counters:
+6
+# Counter Values:
+0
+4
+170
+0
+170
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_12exILN4m68k2OpE81ELj2EEEPNS_1IERS3_RN3snd6Cpu68kERNS6_5SchedE
+# Func Hash:
+650973719118215492
+# Num Counters:
+8
+# Counter Values:
+62
+344207
+0
+0
+344207
+0
+344207
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_13OpdILj1EEC2ERN3snd6Cpu68kERKN4m68k2EaE
+# Func Hash:
+992789558350898038
+# Num Counters:
+16
+# Counter Values:
+0
+13587304
+0
+30579429
+10415064
+1582416
+135713
+0
+1503127
+23064
+0
+0
+0
+23064
+0
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_13OpdILj2EEC2ERN3snd6Cpu68kERKN4m68k2EaE
+# Func Hash:
+205679649839702902
+# Num Counters:
+15
+# Counter Values:
+0
+1721972
+0
+2813474
+334675
+0
+65577
+0
+121892
+338639
+0
+0
+338639
+0
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_13OpdILj4EEC2ERN3snd6Cpu68kERKN4m68k2EaE
+# Func Hash:
+205679649839702902
+# Num Counters:
+15
+# Counter Values:
+0
+4313394
+227286
+6903728
+686479
+14
+15
+0
+6218
+13922
+0
+0
+13922
+0
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_15superERN3snd6Cpu68kE
+# Func Hash:
+798733566933097745
+# Num Counters:
+4
+# Counter Values:
+30852
+0
+0
+0
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_16searchERNS_1IERN3snd6Cpu68kERNS2_5SchedE
+# Func Hash:
+928018418097216420
+# Num Counters:
+7
+# Counter Values:
+13896732
+13718284
+776162
+757444
+773156
+586316
+13896732
+
+model2/snd68k.cpp;_ZN12_GLOBAL__N_18work_outEjRN4m68k4InsnE
+# Func Hash:
+1063705162462123496
+# Num Counters:
+3
+# Counter Values:
+3890
+3
+3
+
+model2/snd68k.cpp;_ZNK12_GLOBAL__N_13OpdILj1EE3getERN3snd6Cpu68kE
+# Func Hash:
+536873293052540031
+# Num Counters:
+4
+# Counter Values:
+0
+3332741
+5186402
+9906022
+
+model2/snd68k.cpp;_ZNK12_GLOBAL__N_13OpdILj1EE3putERN3snd6Cpu68kEj
+# Func Hash:
+591567703849782224
+# Num Counters:
+6
+# Counter Values:
+0
+8505518
+1130387
+3221086
+0
+0
+
+model2/snd68k.cpp;_ZNK12_GLOBAL__N_13OpdILj2EE3getERN3snd6Cpu68kE
+# Func Hash:
+536873293052540031
+# Num Counters:
+4
+# Counter Values:
+0
+230719
+713982
+791718
+
+model2/snd68k.cpp;_ZNK12_GLOBAL__N_13OpdILj4EE3getERN3snd6Cpu68kE
+# Func Hash:
+536873293052540031
+# Num Counters:
+4
+# Counter Values:
+227286
+1656400
+4313366
+478359
+
+model2/snd68k.cpp;_ZNK12_GLOBAL__N_13OpdILj4EE3putERN3snd6Cpu68kEj
+# Func Hash:
+238984481002779099
+# Num Counters:
+3
+# Counter Values:
+0
+138694
+483417
+
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E10_M_managerERSt9_Any_dataRKS9_St18_Manager_operation
+# Func Hash:
+1063705162558100101
+# Num Counters:
+3
+# Counter Values:
+3
+0
+0
+
+model2/snd68k.cpp;_ZNSt17_Function_handlerIFSt8optionalItEjEZN12_GLOBAL__N_18work_outEjRN4m68k4InsnEE3$_0E9_M_invokeERKSt9_Any_dataOj
+# Func Hash:
+431494654108067943
+# Num Counters:
+3
+# Counter Values:
+8330
+8330
+0
+
+model2/state.cpp;_ZN2rt5stateL3mapEj
+# Func Hash:
+784007058953177093
+# Num Counters:
+2
+# Counter Values:
+6
+0
+
+model2/tgp_jit.cpp;_GLOBAL__sub_I_tgp_jit.cpp
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_12RIEiiiij
+# Func Hash:
+757987886657438319
+# Num Counters:
+10
+# Counter Values:
+36918
+36918
+25107
+25107
+25107
+25107
+11811
+0
+25107
+25107
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_13aluEjii
+# Func Hash:
+612928228052987288
+# Num Counters:
+30
+# Counter Values:
+24
+36
+18
+8013
+78
+0
+54
+60
+15
+0
+93
+132
+192
+9
+15
+0
+111
+54
+6
+174
+60
+0
+153
+330
+69
+3
+174
+0
+18
+24
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_13badEj
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+6
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_13preEji
+# Func Hash:
+174542566285385053
+# Num Counters:
+10
+# Counter Values:
+16281
+36
+33
+3
+150
+585
+0
+0
+7368
+7368
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_14deadEj
+# Func Hash:
+1104024241205376610
+# Num Counters:
+16
+# Counter Values:
+1077
+0
+0
+0
+0
+0
+164142
+159306
+2745
+161325
+159306
+147
+11004
+147
+163857
+159306
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_14io_rEjii
+# Func Hash:
+1124680650264541954
+# Num Counters:
+3
+# Counter Values:
+6444
+6468
+6
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_14io_wEji
+# Func Hash:
+1124680650264541954
+# Num Counters:
+3
+# Counter Values:
+144
+147
+24
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_14landEjb
+# Func Hash:
+783548777670198152
+# Num Counters:
+15
+# Counter Values:
+6
+6
+0
+0
+3
+279
+117
+45
+186
+7038
+633
+465
+465
+423
+0
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_14moviEij
+# Func Hash:
+259212325291176844
+# Num Counters:
+12
+# Counter Values:
+141018
+133842
+125613
+131529
+131520
+123300
+7176
+9
+8220
+7572
+133842
+131520
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_14postEji
+# Func Hash:
+31819177960460104
+# Num Counters:
+7
+# Counter Values:
+17055
+738
+0
+669
+0
+135
+144
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_15flagsEibb
+# Func Hash:
+484499721579871344
+# Num Counters:
+6
+# Counter Values:
+1278
+144
+126
+0
+0
+144
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_15reg_rEjj
+# Func Hash:
+837508514457138301
+# Num Counters:
+23
+# Counter Values:
+966
+2430
+1224
+0
+0
+0
+0
+0
+0
+9
+9
+3
+0
+15
+12
+3
+0
+420
+0
+6
+0
+69
+966
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_15reg_wEji
+# Func Hash:
+714317983393973097
+# Num Counters:
+44
+# Counter Values:
+573
+315
+681
+1473
+162
+516
+1200
+291
+579
+705
+24
+60
+705
+705
+255
+24
+21
+54
+126
+0
+0
+0
+0
+66
+6
+9
+0
+18
+6
+0
+0
+57
+0
+6
+78
+216
+15
+3
+0
+0
+0
+0
+60
+513
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_16data_rEjibi
+# Func Hash:
+187771964718986817
+# Num Counters:
+7
+# Counter Values:
+8262
+153
+489
+447
+12
+0
+297
+
+model2/tgp_jit.cpp;_ZN12_GLOBAL__N_16data_wEjbi
+# Func Hash:
+484499718636172262
+# Num Counters:
+6
+# Counter Values:
+1092
+186
+198
+51
+18
+240
+
+pnd_core
+# Func Hash:
+742261418966908927
+# Num Counters:
+1
+# Counter Values:
+3
+
+tj_io_r
+# Func Hash:
+844982797103812556
+# Num Counters:
+4
+# Counter Values:
+13895926
+0
+0
+0
+
+tj_io_w
+# Func Hash:
+844982797103812556
+# Num Counters:
+4
+# Counter Values:
+5180058
+0
+0
+0
+

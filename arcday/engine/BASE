@@ -1,0 +1,1 @@
+alphanu1's daytona-arcade-recomp (https://github.com/alphanu1/daytona-arcade-recomp, BSD 3-Clause, LICENSE), commit de1fc574: the Model 2 board without the translated game. Unchanged; what the MiSTer needs changed is done at build time (model2/*.py). extern/: Berkeley SoftFloat and ymfm, with their licences.

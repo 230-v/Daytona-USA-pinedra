@@ -1,6 +1,8 @@
 # Playing Daytona USA on the MiSTer
 
-The Dreamcast game, US release. No game files are included.
+Two versions are in one download: the Dreamcast game (US release), below, and the arcade game, [further down](#the-arcade-version). Either one works without the other. No game files are included.
+
+# The Dreamcast version
 
 **You need**
 
@@ -42,3 +44,46 @@ Save states are kept in `savestates/Daytona USA` on the SD card, or in that same
 **Good to know**
 
 - Races run at or near 60 frames a second; two players on a split screen at about 55, less at the start.
+
+# The arcade version
+
+Daytona USA for Sega's Model 2 board (1994, Revision A), with its three courses. It needs no disc, only MAME's ROM set.
+
+**You need** Pinedra with its SPEC VR2 core as above, and `daytona.zip` from a current MAME set (15 MB, 37 files). Leave it zipped.
+
+**Install**
+
+1. The same `daytona-usa-mister-VERSION.zip`, unzipped onto the root of the SD card.
+2. Put your `daytona.zip` into `games/daytona/arcade`.
+3. In the **Scripts** menu choose **daytona-usa-arcade**. A wrong or incomplete zip is named at once. The screen stays black for about 15 seconds, while the game's files are read and checked.
+
+**Controls**
+
+| Pad | Game |
+|---|---|
+| R2 or A / L2 or B | accelerate / brake (the triggers by how far they are pressed) |
+| stick or d-pad left, right | steer |
+| R1 / L1 | a gear up / down |
+| X, Y, d-pad up, down | the four view buttons |
+| R3 (right stick pressed) | the racing line on or off |
+| Start | start. No coins are needed |
+
+**The menu**
+
+| Line | What it does |
+|---|---|
+| Video | *FPS Counter*; *Gamma*: as in MAME, off, or in between; *Draw Distance*: how far the scenery is drawn; *Widescreen (trial)*: a wider view, unfinished; *Speed*: the original's 57.5 pictures a second, or 60Hz: smoother on a 60 Hz screen, the game runs 4% faster, music and sounds keep their speed; *Racing Line*: a band on the road, green: full speed, yellow: lift, red: brake. It costs a little speed in the busiest places |
+| Cheats | *Infinite Time* |
+| Savestate Slot, Save state, Restore state | as in the Dreamcast version. Restoring takes about 10 seconds |
+| Region | USA (miles, the default), Japan (kilometres), Export. A change starts the game again |
+| CPU Clock, Pause, Reset | as in the Dreamcast version |
+
+Save states are kept in `savestates/Arcade`, records and settings in `games/daytona/arcade/save`.
+
+**Good to know**
+
+- The arcade board makes 57.5 pictures a second, not 60, and so does this. On a 60 Hz screen a few pictures a second are shown twice: if you notice it, try *Speed: 60Hz* in the Video menu.
+- The FPS Counter's yellow line is the time between the pictures: flat is smooth, a red dot is a late picture.
+- The shadows under other cars flicker now and then. The original does that too.
+- One cabinet only: linked play is not supported yet.
+- If it does not start, look at `games/daytona/arcade/log.txt`.

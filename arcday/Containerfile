@@ -1,0 +1,3 @@
+# The arcade program's build: podman build -t vo-arcade arcday
+FROM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends python3 clang-19 lld-19 llvm-19 g++-arm-linux-gnueabihf && ln -s /usr/bin/ld.lld-19 /usr/local/bin/ld.lld && rm -rf /var/lib/apt/lists/*
